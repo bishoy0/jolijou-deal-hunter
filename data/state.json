@@ -1,11 +1,20 @@
 {
   "initialized": true,
   "products": {
+    "15375487861106": {
+      "title": "Gucci Brown Shoulder Bags MH-233",
+      "price_jpy": 19250.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-shoulder-bags-mh-233",
+      "history": [
+        19250.0
+      ]
+    },
     "15375482618226": {
       "title": "Gucci Brown Pouches MH-231",
       "price_jpy": 7260.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-pouches-mh-231",
       "history": [
+        7260.0,
         7260.0
       ]
     },
@@ -14,6 +23,7 @@
       "price_jpy": 15208.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-mh-230",
       "history": [
+        15208.0,
         15208.0
       ]
     },
@@ -22,6 +32,7 @@
       "price_jpy": 17325.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-green-handle-bags-mh-229",
       "history": [
+        17325.0,
         17325.0
       ]
     },
