@@ -1,11 +1,68 @@
 {
   "initialized": true,
   "products": {
+    "15375626928498": {
+      "title": "Fendi Brown Shoulder Bags MH-241",
+      "price_jpy": 19250.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-shoulder-bags-mh-241",
+      "history": [
+        19250.0
+      ]
+    },
+    "15375625093490": {
+      "title": "Louis Vuitton Beige Tote Bags MH-240",
+      "price_jpy": 24563.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-beige-tote-bags-mh-240",
+      "history": [
+        24563.0
+      ]
+    },
+    "15375621849458": {
+      "title": "Gucci Brown Shoulder Bags MH-239",
+      "price_jpy": 20735.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-shoulder-bags-mh-239",
+      "history": [
+        20735.0
+      ]
+    },
+    "15375621194098": {
+      "title": "Prada Green Tote Bags MH-238",
+      "price_jpy": 15785.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-green-tote-bags-mh-238",
+      "history": [
+        15785.0
+      ]
+    },
+    "15375620604274": {
+      "title": "Celine Brown Shoulder Bags MH-237",
+      "price_jpy": 15015.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-shoulder-bags-mh-237",
+      "history": [
+        15015.0
+      ]
+    },
+    "15375620571506": {
+      "title": "Louis Vuitton Green MH-236",
+      "price_jpy": 13200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-green-mh-236",
+      "history": [
+        13200.0
+      ]
+    },
+    "15375620407666": {
+      "title": "Etro Bordeaux Handle Bags MH-235",
+      "price_jpy": 5940.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/etro-bordeaux-handle-bags-mh-235",
+      "history": [
+        5940.0
+      ]
+    },
     "15375487861106": {
       "title": "Gucci Brown Shoulder Bags MH-233",
       "price_jpy": 19250.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-shoulder-bags-mh-233",
       "history": [
+        19250.0,
         19250.0,
         19250.0,
         19250.0
@@ -16,6 +73,7 @@
       "price_jpy": 7260.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-pouches-mh-231",
       "history": [
+        7260.0,
         7260.0,
         7260.0,
         7260.0,
@@ -30,6 +88,7 @@
         15208.0,
         15208.0,
         15208.0,
+        15208.0,
         15208.0
       ]
     },
@@ -38,6 +97,7 @@
       "price_jpy": 17325.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-green-handle-bags-mh-229",
       "history": [
+        17325.0,
         17325.0,
         17325.0,
         17325.0,
