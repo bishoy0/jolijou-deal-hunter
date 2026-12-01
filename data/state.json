@@ -1,11 +1,164 @@
 {
   "initialized": true,
   "products": {
+    "15379132186994": {
+      "title": "Louis Vuitton Orange Tote Bags MH-287",
+      "price_jpy": 25520.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-orange-tote-bags-mh-287",
+      "history": [
+        25520.0
+      ]
+    },
+    "15379091390834": {
+      "title": "Gucci Beige Shoulder Bags MH-286",
+      "price_jpy": 35574.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-beige-shoulder-bags-mh-286",
+      "history": [
+        35574.0
+      ]
+    },
+    "15379089097074": {
+      "title": "Chanel Beige Handle Bags MH-270",
+      "price_jpy": 24404.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-beige-handle-bags-mh-270",
+      "history": [
+        24404.0
+      ]
+    },
+    "15379087622514": {
+      "title": "Chanel Beige Tote Bags MH-271",
+      "price_jpy": 19250.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-beige-tote-bags-mh-271",
+      "history": [
+        19250.0
+      ]
+    },
+    "15379081068914": {
+      "title": "Louis Vuitton Green Shoulder Bags MH-272",
+      "price_jpy": 28232.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-green-shoulder-bags-mh-272",
+      "history": [
+        28232.0
+      ]
+    },
+    "15379079725426": {
+      "title": "Celine Beige Handle Bags MH-273",
+      "price_jpy": 19250.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-beige-handle-bags-mh-273",
+      "history": [
+        19250.0
+      ]
+    },
+    "15379073073522": {
+      "title": "Chloe Pink Handle Bags MH-274",
+      "price_jpy": 19250.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chloe-pink-handle-bags-mh-274",
+      "history": [
+        19250.0
+      ]
+    },
+    "15379066847602": {
+      "title": "Prada Blue Tote Bags MH-275",
+      "price_jpy": 34496.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-blue-tote-bags-mh-275",
+      "history": [
+        34496.0
+      ]
+    },
+    "15379063832946": {
+      "title": "Celine Brown Tote Bags MH-276",
+      "price_jpy": 12540.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-276",
+      "history": [
+        12540.0
+      ]
+    },
+    "15379062522226": {
+      "title": "Prada Blue Tote Bags MH-277",
+      "price_jpy": 28232.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-blue-tote-bags-mh-277",
+      "history": [
+        28232.0
+      ]
+    },
+    "15379061277042": {
+      "title": "Dior Brown Shoulder Bags MH-278",
+      "price_jpy": 22649.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-brown-shoulder-bags-mh-278",
+      "history": [
+        22649.0
+      ]
+    },
+    "15379059212658": {
+      "title": "Bottega Veneta Brown Shoulder Bags MH-279",
+      "price_jpy": 32648.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/bottega-veneta-brown-shoulder-bags-mh-279",
+      "history": [
+        32648.0
+      ]
+    },
+    "15379056689522": {
+      "title": "Louis Vuitton Red Handle Bags MH-280",
+      "price_jpy": 19778.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-red-handle-bags-mh-280",
+      "history": [
+        19778.0
+      ]
+    },
+    "15379052429682": {
+      "title": "Louis Vuitton Brown Shoulder Bags MH-281",
+      "price_jpy": 19250.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-mh-281",
+      "history": [
+        19250.0
+      ]
+    },
+    "15379050529138": {
+      "title": "Louis Vuitton Brown Travel Bags MH-282",
+      "price_jpy": 56210.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-travel-bags-mh-282",
+      "history": [
+        56210.0
+      ]
+    },
+    "15379048694130": {
+      "title": "Louis Vuitton Brown Travel Bags MH-283",
+      "price_jpy": 52668.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-travel-bags-mh-283",
+      "history": [
+        52668.0
+      ]
+    },
+    "15379037847922": {
+      "title": "Louis Vuitton Red Handle Bags MH-284",
+      "price_jpy": 30146.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-red-handle-bags-mh-284",
+      "history": [
+        30146.0
+      ]
+    },
+    "15379030507890": {
+      "title": "Louis Vuitton Brown Travel Bags MH-285",
+      "price_jpy": 52668.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-travel-bags-mh-285",
+      "history": [
+        52668.0
+      ]
+    },
+    "15378976145778": {
+      "title": "Dior Bordeaux Shoulder Bags MH-269",
+      "price_jpy": 13200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-bordeaux-shoulder-bags-mh-269",
+      "history": [
+        13200.0
+      ]
+    },
     "15378949898610": {
       "title": "Balenciaga White Tote Bags MH-232",
       "price_jpy": 23925.0,
       "url": "https://8ythrr-ay.myshopify.com/products/balenciaga-white-tote-bags-mh-232",
       "history": [
+        23925.0,
         23925.0
       ]
     },
@@ -14,6 +167,7 @@
       "price_jpy": 19250.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-green-handle-bags-mh-253",
       "history": [
+        19250.0,
         19250.0
       ]
     },
@@ -22,6 +176,7 @@
       "price_jpy": 4840.0,
       "url": "https://8ythrr-ay.myshopify.com/products/tory-burch-blue-tote-bags-mh-267",
       "history": [
+        4840.0,
         4840.0
       ]
     },
@@ -30,6 +185,7 @@
       "price_jpy": 4840.0,
       "url": "https://8ythrr-ay.myshopify.com/products/tory-burch-beige-tote-bags-mh-265",
       "history": [
+        4840.0,
         4840.0
       ]
     },
@@ -38,6 +194,7 @@
       "price_jpy": 7040.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-small-goods-mh-264",
       "history": [
+        7040.0,
         7040.0
       ]
     },
@@ -46,6 +203,7 @@
       "price_jpy": 4840.0,
       "url": "https://8ythrr-ay.myshopify.com/products/chloe-black-tote-bags-mh-263",
       "history": [
+        4840.0,
         4840.0
       ]
     },
@@ -54,6 +212,7 @@
       "price_jpy": 13200.0,
       "url": "https://8ythrr-ay.myshopify.com/products/balenciaga-blue-tote-bags-mh-262",
       "history": [
+        13200.0,
         13200.0
       ]
     },
@@ -62,6 +221,7 @@
       "price_jpy": 4840.0,
       "url": "https://8ythrr-ay.myshopify.com/products/kate-spade-green-shoulder-bags-mh-261",
       "history": [
+        4840.0,
         4840.0
       ]
     },
