@@ -1,6 +1,78 @@
 {
   "initialized": true,
   "products": {
+    "15385511166322": {
+      "title": "MARIO VALENTINO Brown MH-383",
+      "price_jpy": 6210.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/mario-valentino-brown-mh-383",
+      "history": [
+        6210.0
+      ]
+    },
+    "15385508675954": {
+      "title": "Louis Vuitton Brown MH-382",
+      "price_jpy": 14088.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-mh-382",
+      "history": [
+        14088.0
+      ]
+    },
+    "15385506578802": {
+      "title": "Celine Brown MH-381",
+      "price_jpy": 13800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-mh-381",
+      "history": [
+        13800.0
+      ]
+    },
+    "15385261998450": {
+      "title": "Gucci Black Tote Bags MH-380",
+      "price_jpy": 20125.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-black-tote-bags-mh-380",
+      "history": [
+        20125.0
+      ]
+    },
+    "15385239224690": {
+      "title": "Gucci Brown Tote Bags MH-379",
+      "price_jpy": 20125.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-tote-bags-mh-379",
+      "history": [
+        20125.0
+      ]
+    },
+    "15385192890738": {
+      "title": "Dior Bordeaux Pouches MH-378",
+      "price_jpy": 14088.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-bordeaux-pouches-mh-378",
+      "history": [
+        14088.0
+      ]
+    },
+    "15385173885298": {
+      "title": "Loewe Brown MH-377",
+      "price_jpy": 13110.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/loewe-brown-pouches-mh-377",
+      "history": [
+        13110.0
+      ]
+    },
+    "15385144852850": {
+      "title": "Louis Vuitton Brown MH-376",
+      "price_jpy": 20125.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-mh-376",
+      "history": [
+        20125.0
+      ]
+    },
+    "15385119293810": {
+      "title": "Gucci Brown Shoulder Bags MH-375",
+      "price_jpy": 34132.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-shoulder-bags-mh-375",
+      "history": [
+        34132.0
+      ]
+    },
     "15382295183730": {
       "title": "Gucci Brown Travel Bags MH-374",
       "price_jpy": 17911.0,
@@ -3151,7 +3223,7 @@
       "price_jpy": 8300.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-small-goods-a-21580",
       "history": [
-        5300.0,
+        8300.0,
         8300.0,
         8300.0,
         8300.0,
@@ -7022,40 +7094,6 @@
         15496.0
       ]
     },
-    "15368637972850": {
-      "title": "Saint Laurent Brown Shoulder Bags MH-197",
-      "price_jpy": 15525.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-brown-shoulder-bags-mh-197",
-      "history": [
-        15525.0,
-        15525.0,
-        15525.0,
-        15525.0,
-        15525.0,
-        15525.0,
-        15525.0,
-        15525.0,
-        15525.0,
-        15525.0
-      ]
-    },
-    "15368636891506": {
-      "title": "Dior Red Shoulder Bags MH-196",
-      "price_jpy": 17768.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/dior-red-shoulder-bags-mh-196",
-      "history": [
-        17768.0,
-        17768.0,
-        17768.0,
-        17768.0,
-        17768.0,
-        17768.0,
-        17768.0,
-        17768.0,
-        17768.0,
-        17768.0
-      ]
-    },
     "15364531061106": {
       "title": "Chanel Black Handle Bags MH-194",
       "price_jpy": 36190.0,
@@ -9859,23 +9897,6 @@
         32100.0,
         32100.0,
         32100.0
-      ]
-    },
-    "15362733441394": {
-      "title": "Celine Shoulder Bags A-21150",
-      "price_jpy": 30600.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/celine-shoulder-bags-a-21150",
-      "history": [
-        30600.0,
-        30600.0,
-        30600.0,
-        30600.0,
-        30600.0,
-        30600.0,
-        30600.0,
-        30600.0,
-        30600.0,
-        30600.0
       ]
     },
     "15362733408626": {
@@ -61160,7 +61181,7 @@
         14705.0,
         14705.0,
         14705.0,
-        14705.0,
+        13259.0,
         13259.0,
         13259.0,
         13259.0,
@@ -61211,7 +61232,7 @@
         38760.0,
         38760.0,
         38760.0,
-        38760.0,
+        34955.0,
         34955.0,
         34955.0,
         34955.0,
@@ -61908,7 +61929,7 @@
         87295.0,
         87295.0,
         87295.0,
-        87295.0,
+        81962.0,
         81962.0,
         81962.0,
         81962.0,
@@ -72591,23 +72612,6 @@
         14500.0
       ]
     },
-    "15086372618610": {
-      "title": "Prada Black Handle Bags A-16501",
-      "price_jpy": 29000.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/prada-black-handle-bags-a-16501",
-      "history": [
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0
-      ]
-    },
     "15086372585842": {
       "title": "Prada Black Tote Bags A-16500",
       "price_jpy": 30600.0,
@@ -73541,23 +73545,6 @@
         5300.0,
         5300.0,
         5300.0
-      ]
-    },
-    "15086373962098": {
-      "title": "Prada Black Handle Bags A-16371",
-      "price_jpy": 29000.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/prada-black-handle-bags-a-16371",
-      "history": [
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0,
-        29000.0
       ]
     },
     "15086377337202": {
