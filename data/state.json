@@ -12113,6 +12113,7 @@
         48300.0,
         48300.0,
         48300.0,
+        48300.0,
         48300.0
       ]
     },
@@ -20621,6 +20622,7 @@
       "price_jpy": 42500.0,
       "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-black-belts-a-20013",
       "history": [
+        42500.0,
         42500.0,
         42500.0,
         42500.0,
@@ -33382,6 +33384,7 @@
       "price_jpy": 36200.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-black-wallets-a-19107",
       "history": [
+        36200.0,
         36200.0,
         36200.0,
         36200.0,
@@ -50393,6 +50396,7 @@
       "price_jpy": 12900.0,
       "url": "https://8ythrr-ay.myshopify.com/products/prada-blue-wallets-a-17852",
       "history": [
+        12900.0,
         12900.0,
         12900.0,
         12900.0,
@@ -121120,5 +121124,5 @@
       ]
     }
   },
-  "last_exchange_rate": 0.00576
+  "last_exchange_rate": 0.0057488
 }
