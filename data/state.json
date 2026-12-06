@@ -1,6 +1,14 @@
 {
   "initialized": true,
   "products": {
+    "15395686613362": {
+      "title": "Louis Vuitton Brown Shoulder Bags MH-401",
+      "price_jpy": 23845.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-mh-401",
+      "history": [
+        23845.0
+      ]
+    },
     "15395462578546": {
       "title": "Dunhill Black MH-222",
       "price_jpy": 13110.0,
@@ -193,7 +201,7 @@
       "price_jpy": 18113.0,
       "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-brown-shoulder-bags-mh-197",
       "history": [
-        15525.0,
+        18113.0,
         18113.0,
         18113.0,
         18113.0,
@@ -210,7 +218,7 @@
       "price_jpy": 20125.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dior-red-shoulder-bags-mh-196",
       "history": [
-        17768.0,
+        20125.0,
         20125.0,
         20125.0,
         20125.0,
@@ -227,7 +235,7 @@
       "price_jpy": 50393.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-mh-163",
       "history": [
-        53993.0,
+        50393.0,
         50393.0,
         50393.0,
         50393.0,
@@ -244,7 +252,7 @@
       "price_jpy": 9430.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-bordeaux-shoulder-bags-mh-162",
       "history": [
-        5348.0,
+        9430.0,
         9430.0,
         9430.0,
         9430.0,
@@ -261,7 +269,7 @@
       "price_jpy": 11960.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-mh-161",
       "history": [
-        7245.0,
+        11960.0,
         11960.0,
         11960.0,
         11960.0,
@@ -278,7 +286,7 @@
       "price_jpy": 10580.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-mh-160",
       "history": [
-        6210.0,
+        10580.0,
         10580.0,
         10580.0,
         10580.0,
@@ -295,7 +303,7 @@
       "price_jpy": 9430.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-gray-handle-bags-mh-159",
       "history": [
-        5348.0,
+        9430.0,
         9430.0,
         9430.0,
         9430.0,
@@ -312,7 +320,7 @@
       "price_jpy": 11960.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-mh-158",
       "history": [
-        7245.0,
+        11960.0,
         11960.0,
         11960.0,
         11960.0,
@@ -329,7 +337,7 @@
       "price_jpy": 9430.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-mh-157",
       "history": [
-        5348.0,
+        9430.0,
         9430.0,
         9430.0,
         9430.0,
@@ -380,7 +388,7 @@
       "price_jpy": 11960.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-handle-bags-mh-148",
       "history": [
-        7245.0,
+        11960.0,
         11960.0,
         11960.0,
         11960.0,
@@ -397,7 +405,7 @@
       "price_jpy": 13800.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-mh-136",
       "history": [
-        10695.0,
+        13800.0,
         13800.0,
         13800.0,
         13800.0,
@@ -414,7 +422,7 @@
       "price_jpy": 14289.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-mh-134",
       "history": [
-        12248.0,
+        14289.0,
         14289.0,
         14289.0,
         14289.0,
@@ -431,7 +439,7 @@
       "price_jpy": 14289.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-133",
       "history": [
-        12248.0,
+        14289.0,
         14289.0,
         14289.0,
         14289.0,
@@ -448,7 +456,7 @@
       "price_jpy": 25513.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dior-black-shoulder-bags-mh-132",
       "history": [
-        26393.0,
+        25513.0,
         25513.0,
         25513.0,
         25513.0,
@@ -465,7 +473,7 @@
       "price_jpy": 11960.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-tote-bags-mh-91",
       "history": [
-        7245.0,
+        11960.0,
         11960.0,
         11960.0,
         11960.0,
@@ -482,7 +490,7 @@
       "price_jpy": 10580.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-brown-mh-90",
       "history": [
-        6210.0,
+        10580.0,
         10580.0,
         10580.0,
         10580.0,
@@ -499,7 +507,7 @@
       "price_jpy": 8050.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-brown-handle-bags-mh-89",
       "history": [
-        4313.0,
+        8050.0,
         8050.0,
         8050.0,
         8050.0,
@@ -516,7 +524,7 @@
       "price_jpy": 11960.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-handle-bags-mh-88",
       "history": [
-        7245.0,
+        11960.0,
         11960.0,
         11960.0,
         11960.0,
@@ -533,7 +541,7 @@
       "price_jpy": 9430.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-mh-87",
       "history": [
-        5348.0,
+        9430.0,
         9430.0,
         9430.0,
         9430.0,
@@ -550,7 +558,7 @@
       "price_jpy": 8050.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-shoulder-bags-mh-85",
       "history": [
-        4313.0,
+        8050.0,
         8050.0,
         8050.0,
         8050.0,
@@ -1108,7 +1116,7 @@
     },
     "15380702200178": {
       "title": "Bally Black Shoulder Bags MH-333",
-      "price_jpy": 21735.0,
+      "price_jpy": 21839.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-shoulder-bags-mh-333",
       "history": [
         21735.0,
@@ -1120,12 +1128,12 @@
         21735.0,
         21735.0,
         21735.0,
-        21735.0
+        21839.0
       ]
     },
     "15380702134642": {
       "title": "Bally Brown Shoulder Bags MH-332",
-      "price_jpy": 24150.0,
+      "price_jpy": 24265.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-brown-shoulder-bags-mh-332",
       "history": [
         24150.0,
@@ -1137,7 +1145,7 @@
         24150.0,
         24150.0,
         24150.0,
-        24150.0
+        24265.0
       ]
     },
     "15380702036338": {
@@ -1159,7 +1167,7 @@
     },
     "15380701970802": {
       "title": "Bally Black Shoulder Bags MH-330",
-      "price_jpy": 24150.0,
+      "price_jpy": 24265.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-shoulder-bags-mh-330",
       "history": [
         24150.0,
@@ -1171,12 +1179,12 @@
         24150.0,
         24150.0,
         24150.0,
-        24150.0
+        24265.0
       ]
     },
     "15380701905266": {
       "title": "Burberry Brown Pouches MH-329",
-      "price_jpy": 36225.0,
+      "price_jpy": 36398.0,
       "url": "https://8ythrr-ay.myshopify.com/products/burberry-brown-pouches-mh-329",
       "history": [
         36225.0,
@@ -1188,12 +1196,12 @@
         36225.0,
         36225.0,
         36225.0,
-        36225.0
+        36398.0
       ]
     },
     "15380701774194": {
       "title": "Etro Brown Handle Bags MH-328",
-      "price_jpy": 18113.0,
+      "price_jpy": 18199.0,
       "url": "https://8ythrr-ay.myshopify.com/products/etro-brown-handle-bags-mh-328",
       "history": [
         18113.0,
@@ -1205,12 +1213,12 @@
         18113.0,
         18113.0,
         18113.0,
-        18113.0
+        18199.0
       ]
     },
     "15380700529010": {
       "title": "Etro Brown Pouches MH-327",
-      "price_jpy": 10868.0,
+      "price_jpy": 10919.0,
       "url": "https://8ythrr-ay.myshopify.com/products/etro-brown-pouches-mh-327",
       "history": [
         10868.0,
@@ -1222,12 +1230,12 @@
         10868.0,
         10868.0,
         10868.0,
-        10868.0
+        10919.0
       ]
     },
     "15380700201330": {
       "title": "Burberry Beige Apparel MH-326",
-      "price_jpy": 12075.0,
+      "price_jpy": 12133.0,
       "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-apparel-mh-326",
       "history": [
         12075.0,
@@ -1239,12 +1247,12 @@
         12075.0,
         12075.0,
         12075.0,
-        12075.0
+        12133.0
       ]
     },
     "15380700004722": {
       "title": "Givenchy White Scarves MH-325",
-      "price_jpy": 10868.0,
+      "price_jpy": 10919.0,
       "url": "https://8ythrr-ay.myshopify.com/products/givenchy-white-scarves-mh-325",
       "history": [
         10868.0,
@@ -1256,12 +1264,12 @@
         10868.0,
         10868.0,
         10868.0,
-        10868.0
+        10919.0
       ]
     },
     "15380699939186": {
       "title": "FOXEY Yellow Apparel MH-324",
-      "price_jpy": 12075.0,
+      "price_jpy": 12133.0,
       "url": "https://8ythrr-ay.myshopify.com/products/foxey-yellow-apparel-mh-324",
       "history": [
         12075.0,
@@ -1273,7 +1281,7 @@
         12075.0,
         12075.0,
         12075.0,
-        12075.0
+        12133.0
       ]
     },
     "15380699840882": {
@@ -1295,7 +1303,7 @@
     },
     "15380699414898": {
       "title": "Hermes Multicolor Scarves MH-321",
-      "price_jpy": 54338.0,
+      "price_jpy": 54596.0,
       "url": "https://8ythrr-ay.myshopify.com/products/hermes-multicolor-scarves-mh-321",
       "history": [
         54338.0,
@@ -1307,12 +1315,12 @@
         54338.0,
         54338.0,
         54338.0,
-        54338.0
+        54596.0
       ]
     },
     "15380698431858": {
       "title": "Saint Laurent Multicolor Scarves MH-320",
-      "price_jpy": 8453.0,
+      "price_jpy": 8493.0,
       "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-multicolor-scarves-mh-320",
       "history": [
         8453.0,
@@ -1324,7 +1332,7 @@
         8453.0,
         8453.0,
         8453.0,
-        8453.0
+        8493.0
       ]
     },
     "15380615823730": {
