@@ -1,6 +1,14 @@
 {
   "initialized": true,
   "products": {
+    "15398521012594": {
+      "title": "Saint Laurent Brown Shoulder Bags MH-402",
+      "price_jpy": 27514.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-brown-shoulder-bags-mh-402",
+      "history": [
+        27514.0
+      ]
+    },
     "15395797238130": {
       "title": "Louis Vuitton Red Tote Bags MH-365",
       "price_jpy": 20125.0,
@@ -132,7 +140,7 @@
         23845.0,
         23845.0,
         23845.0,
-        23845.0,
+        26450.0,
         26450.0,
         26450.0
       ]
@@ -778,7 +786,7 @@
         16704.0,
         16704.0,
         16704.0,
-        16704.0,
+        26450.0,
         26450.0,
         26450.0
       ]
@@ -812,7 +820,7 @@
         20677.0,
         20677.0,
         20677.0,
-        20677.0,
+        20700.0,
         20700.0,
         20700.0
       ]
@@ -6087,23 +6095,6 @@
         20125.0
       ]
     },
-    "15378912444786": {
-      "title": "Tory Burch Blue Tote Bags MH-267",
-      "price_jpy": 5060.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/tory-burch-blue-tote-bags-mh-267",
-      "history": [
-        5060.0,
-        5060.0,
-        5060.0,
-        5060.0,
-        5060.0,
-        5060.0,
-        5060.0,
-        5060.0,
-        5060.0,
-        5060.0
-      ]
-    },
     "15378861949298": {
       "title": "Tory Burch Beige Tote Bags MH-265",
       "price_jpy": 5060.0,
@@ -6119,23 +6110,6 @@
         5060.0,
         5060.0,
         5060.0
-      ]
-    },
-    "15378859000178": {
-      "title": "Dunhill Black Small goods MH-264",
-      "price_jpy": 7360.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-small-goods-mh-264",
-      "history": [
-        7360.0,
-        7360.0,
-        7360.0,
-        7360.0,
-        7360.0,
-        7360.0,
-        7360.0,
-        7360.0,
-        7360.0,
-        7360.0
       ]
     },
     "15378850808178": {
@@ -6170,40 +6144,6 @@
         5060.0,
         5060.0,
         5060.0
-      ]
-    },
-    "15377225744754": {
-      "title": "Balenciaga Gray MH-260",
-      "price_jpy": 30015.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/balenciaga-gray-mh-260",
-      "history": [
-        30015.0,
-        30015.0,
-        30015.0,
-        30015.0,
-        30015.0,
-        30015.0,
-        30015.0,
-        30015.0,
-        30015.0,
-        30015.0
-      ]
-    },
-    "15377197302130": {
-      "title": "MCM Brown Handle Bags MH-257",
-      "price_jpy": 18113.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/mcm-brown-handle-bags-mh-257",
-      "history": [
-        18113.0,
-        18113.0,
-        18113.0,
-        18113.0,
-        18113.0,
-        18113.0,
-        18113.0,
-        18113.0,
-        18113.0,
-        18113.0
       ]
     },
     "15375482618226": {
@@ -38426,7 +38366,7 @@
       "price_jpy": 167195.0,
       "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-shoulder-bags-a-17978",
       "history": [
-        209000.0,
+        167195.0,
         167195.0,
         167195.0,
         167195.0,
@@ -41724,7 +41664,7 @@
       "price_jpy": 153340.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-black-shoulder-bags-a-17973",
       "history": [
-        204500.0,
+        153340.0,
         153340.0,
         153340.0,
         153340.0,
@@ -41911,7 +41851,7 @@
       "price_jpy": 153340.0,
       "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-shoulder-bags-a-17971",
       "history": [
-        191700.0,
+        153340.0,
         153340.0,
         153340.0,
         153340.0,
@@ -46433,7 +46373,7 @@
       "price_jpy": 13600.0,
       "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-apparel-a-18241",
       "history": [
-        14400.0,
+        13600.0,
         13600.0,
         13600.0,
         13600.0,
@@ -49119,7 +49059,7 @@
       "price_jpy": 50660.0,
       "url": "https://8ythrr-ay.myshopify.com/products/chanel-beige-handle-bags-a-18036",
       "history": [
-        53640.0,
+        50660.0,
         50660.0,
         50660.0,
         50660.0,
@@ -49136,7 +49076,7 @@
       "price_jpy": 12325.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dior-black-small-goods-a-18052",
       "history": [
-        13050.0,
+        12325.0,
         12325.0,
         12325.0,
         12325.0,
@@ -49204,7 +49144,7 @@
       "price_jpy": 147447.0,
       "url": "https://8ythrr-ay.myshopify.com/products/chanel-blue-handle-bags-a-18042",
       "history": [
-        184800.0,
+        147447.0,
         147447.0,
         147447.0,
         147447.0,
@@ -52315,7 +52255,7 @@
       "price_jpy": 48556.0,
       "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-black-tote-bags-a-17802",
       "history": [
-        57060.0,
+        48556.0,
         48556.0,
         48556.0,
         48556.0,
