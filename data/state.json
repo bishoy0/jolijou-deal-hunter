@@ -1,11 +1,1772 @@
 {
   "initialized": true,
   "products": {
+    "15400971927922": {
+      "title": "Burberry Apparel A-22258",
+      "price_jpy": 8400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-apparel-a-22258",
+      "history": [
+        8400.0
+      ]
+    },
+    "15400971829618": {
+      "title": "Dior Black Umbrellas A-22235",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-black-umbrellas-a-22235",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400969929074": {
+      "title": "Coach Green Handle Bags A-22282",
+      "price_jpy": 16900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/coach-green-handle-bags-a-22282",
+      "history": [
+        16900.0
+      ]
+    },
+    "15400969896306": {
+      "title": "Hermes Pink Small goods A-22279",
+      "price_jpy": 24700.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/hermes-pink-small-goods-a-22279",
+      "history": [
+        24700.0
+      ]
+    },
+    "15400969798002": {
+      "title": "Chanel Shoulder Bags A-22285",
+      "price_jpy": 265200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-shoulder-bags-a-22285",
+      "history": [
+        265200.0
+      ]
+    },
+    "15400969765234": {
+      "title": "Chanel Black Pouches A-22286",
+      "price_jpy": 22500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-pouches-a-22286",
+      "history": [
+        22500.0
+      ]
+    },
+    "15400969699698": {
+      "title": "Prada Blue Handle Bags A-22276",
+      "price_jpy": 56500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-blue-handle-bags-a-22276",
+      "history": [
+        56500.0
+      ]
+    },
+    "15400969666930": {
+      "title": "Chanel Black Shoulder Bags A-22283",
+      "price_jpy": 161400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-shoulder-bags-a-22283",
+      "history": [
+        161400.0
+      ]
+    },
+    "15400969634162": {
+      "title": "Miu Miu White Small goods A-22293",
+      "price_jpy": 12900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/miu-miu-white-small-goods-a-22293",
+      "history": [
+        12900.0
+      ]
+    },
+    "15400969568626": {
+      "title": "Celine Brown Handle Bags A-22284",
+      "price_jpy": 39800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-handle-bags-a-22284",
+      "history": [
+        39800.0
+      ]
+    },
+    "15400969535858": {
+      "title": "Dior Gold Necklaces A-22292",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-gold-necklaces-a-22292",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400969503090": {
+      "title": "Chanel Black Small goods A-22287",
+      "price_jpy": 22500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-small-goods-a-22287",
+      "history": [
+        22500.0
+      ]
+    },
+    "15400969470322": {
+      "title": "Burberry Brown Scarves A-22270",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-brown-scarves-a-22270",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400969437554": {
+      "title": "Prada Green Small goods A-22280",
+      "price_jpy": 10000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-green-small-goods-a-22280",
+      "history": [
+        10000.0
+      ]
+    },
+    "15400969404786": {
+      "title": "Louis Vuitton Gold Necklaces A-22275",
+      "price_jpy": 31900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-gold-necklaces-a-22275",
+      "history": [
+        31900.0
+      ]
+    },
+    "15400969372018": {
+      "title": "Chanel Black Shoulder Bags A-22274",
+      "price_jpy": 334900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-shoulder-bags-a-22274",
+      "history": [
+        334900.0
+      ]
+    },
+    "15400969306482": {
+      "title": "Chanel Black Handle Bags A-22278",
+      "price_jpy": 152600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-handle-bags-a-22278",
+      "history": [
+        152600.0
+      ]
+    },
+    "15400969273714": {
+      "title": "Chanel Silver Earrings A-22288",
+      "price_jpy": 57800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-silver-earrings-a-22288",
+      "history": [
+        57800.0
+      ]
+    },
+    "15400969240946": {
+      "title": "Burberry Apparel A-22272",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-apparel-a-22272",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400969208178": {
+      "title": "Loewe Brown Small goods A-22289",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/loewe-brown-small-goods-a-22289",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400977236338": {
+      "title": "Louis Vuitton Brown Small goods A-22207",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-small-goods-a-22207",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400977170802": {
+      "title": "Louis Vuitton Brown Handle Bags A-22208",
+      "price_jpy": 51900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-handle-bags-a-22208",
+      "history": [
+        51900.0
+      ]
+    },
+    "15400977105266": {
+      "title": "Louis Vuitton Brown A-22198",
+      "price_jpy": 32100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-a-22198",
+      "history": [
+        32100.0
+      ]
+    },
+    "15400977072498": {
+      "title": "Ferragamo Brown Handle Bags A-22204",
+      "price_jpy": 26000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-brown-handle-bags-a-22204",
+      "history": [
+        26000.0
+      ]
+    },
+    "15400977039730": {
+      "title": "Miu Miu Black Shoulder Bags A-22172",
+      "price_jpy": 56500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/miu-miu-black-shoulder-bags-a-22172",
+      "history": [
+        56500.0
+      ]
+    },
+    "15400977006962": {
+      "title": "Louis Vuitton Silver Earrings A-22191",
+      "price_jpy": 27500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-silver-earrings-a-22191",
+      "history": [
+        27500.0
+      ]
+    },
+    "15400976974194": {
+      "title": "Prada Black Tote Bags A-22203",
+      "price_jpy": 32100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-black-tote-bags-a-22203",
+      "history": [
+        32100.0
+      ]
+    },
+    "15400976941426": {
+      "title": "Balenciaga Beige Handle Bags A-22173",
+      "price_jpy": 53500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/balenciaga-beige-handle-bags-a-22173",
+      "history": [
+        53500.0
+      ]
+    },
+    "15400976908658": {
+      "title": "Prada Black Tote Bags A-22182",
+      "price_jpy": 30600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-black-tote-bags-a-22182",
+      "history": [
+        30600.0
+      ]
+    },
+    "15400976875890": {
+      "title": "Louis Vuitton Green Shoulder Bags A-22201",
+      "price_jpy": 39700.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-green-shoulder-bags-a-22201",
+      "history": [
+        39700.0
+      ]
+    },
+    "15400976843122": {
+      "title": "Louis Vuitton Black A-22177",
+      "price_jpy": 26000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-black-a-22177",
+      "history": [
+        26000.0
+      ]
+    },
+    "15400976810354": {
+      "title": "Louis Vuitton Black Handle Bags A-22209",
+      "price_jpy": 61100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-black-handle-bags-a-22209",
+      "history": [
+        61100.0
+      ]
+    },
+    "15400976777586": {
+      "title": "Chanel Gold Earrings A-22184",
+      "price_jpy": 45800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-gold-earrings-a-22184",
+      "history": [
+        45800.0
+      ]
+    },
+    "15400976744818": {
+      "title": "Chanel Gold Necklaces A-22192",
+      "price_jpy": 48900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-gold-necklaces-a-22192",
+      "history": [
+        48900.0
+      ]
+    },
+    "15400976712050": {
+      "title": "Louis Vuitton Green Small goods A-22206",
+      "price_jpy": 9300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-green-small-goods-a-22206",
+      "history": [
+        9300.0
+      ]
+    },
+    "15400974516594": {
+      "title": "Loewe Brown Small goods A-22226",
+      "price_jpy": 6900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/loewe-brown-small-goods-a-22226",
+      "history": [
+        6900.0
+      ]
+    },
+    "15400974451058": {
+      "title": "Gucci Silver Small goods A-22225",
+      "price_jpy": 24400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-silver-small-goods-a-22225",
+      "history": [
+        24400.0
+      ]
+    },
+    "15400974385522": {
+      "title": "Prada Red Small goods A-22228",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-red-small-goods-a-22228",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400974352754": {
+      "title": "Celine Gold Necklaces A-22222",
+      "price_jpy": 16000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-necklaces-a-22222",
+      "history": [
+        16000.0
+      ]
+    },
+    "15400974319986": {
+      "title": "Fendi Navy Umbrellas A-22213",
+      "price_jpy": 6800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-navy-umbrellas-a-22213",
+      "history": [
+        6800.0
+      ]
+    },
+    "15400974287218": {
+      "title": "Versace Purple Umbrellas A-22218",
+      "price_jpy": 6900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/versace-purple-umbrellas-a-22218",
+      "history": [
+        6900.0
+      ]
+    },
+    "15400974254450": {
+      "title": "Celine Gold Small goods A-22227",
+      "price_jpy": 14500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-small-goods-a-22227",
+      "history": [
+        14500.0
+      ]
+    },
+    "15400974221682": {
+      "title": "Celine Gold Small goods A-22220",
+      "price_jpy": 14500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-small-goods-a-22220",
+      "history": [
+        14500.0
+      ]
+    },
+    "15400974188914": {
+      "title": "Celine Orange Umbrellas A-22212",
+      "price_jpy": 6900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-orange-umbrellas-a-22212",
+      "history": [
+        6900.0
+      ]
+    },
+    "15400974156146": {
+      "title": "Celine Gold Earrings A-22224",
+      "price_jpy": 24400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-earrings-a-22224",
+      "history": [
+        24400.0
+      ]
+    },
+    "15400974090610": {
+      "title": "Fendi Navy Umbrellas A-22211",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-navy-umbrellas-a-22211",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400974025074": {
+      "title": "Celine Black Small goods A-22231",
+      "price_jpy": 3800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-black-small-goods-a-22231",
+      "history": [
+        3800.0
+      ]
+    },
+    "15400973992306": {
+      "title": "Dior Silver Necklaces A-22221",
+      "price_jpy": 14500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-silver-necklaces-a-22221",
+      "history": [
+        14500.0
+      ]
+    },
+    "15400973959538": {
+      "title": "Celine Gold Earrings A-22223",
+      "price_jpy": 16000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-earrings-a-22223",
+      "history": [
+        16000.0
+      ]
+    },
+    "15400973926770": {
+      "title": "Louis Vuitton Gray Shoulder Bags A-22210",
+      "price_jpy": 53500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-gray-shoulder-bags-a-22210",
+      "history": [
+        53500.0
+      ]
+    },
+    "15400973861234": {
+      "title": "Fendi Green Umbrellas A-22214",
+      "price_jpy": 6900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-green-umbrellas-a-22214",
+      "history": [
+        6900.0
+      ]
+    },
+    "15400973828466": {
+      "title": "Fendi Brown Umbrellas A-22216",
+      "price_jpy": 6900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-umbrellas-a-22216",
+      "history": [
+        6900.0
+      ]
+    },
+    "15400972648818": {
+      "title": "Chanel Black Scarves A-22244",
+      "price_jpy": 21400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-scarves-a-22244",
+      "history": [
+        21400.0
+      ]
+    },
+    "15400972616050": {
+      "title": "Chanel Black Scarves A-22250",
+      "price_jpy": 24400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-scarves-a-22250",
+      "history": [
+        24400.0
+      ]
+    },
+    "15400972517746": {
+      "title": "Gucci Brown Scarves A-22260",
+      "price_jpy": 13000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-scarves-a-22260",
+      "history": [
+        13000.0
+      ]
+    },
+    "15400972484978": {
+      "title": "Chanel Black Scarves A-22247",
+      "price_jpy": 24400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-scarves-a-22247",
+      "history": [
+        24400.0
+      ]
+    },
+    "15400972452210": {
+      "title": "Celine Multicolor Scarves A-22263",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-multicolor-scarves-a-22263",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400972419442": {
+      "title": "Prada Green Scarves A-22256",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-green-scarves-a-22256",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400972386674": {
+      "title": "Gucci Pink Scarves A-22254",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-pink-scarves-a-22254",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400972321138": {
+      "title": "Dior Silver Small goods A-22234",
+      "price_jpy": 16000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-silver-small-goods-a-22234",
+      "history": [
+        16000.0
+      ]
+    },
+    "15400972288370": {
+      "title": "Burberry Apparel A-22242",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-apparel-a-22242",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400972222834": {
+      "title": "Versace Gold Necklaces A-22236",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/versace-gold-necklaces-a-22236",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400972190066": {
+      "title": "Dior Gold Brooches A-22233",
+      "price_jpy": 21400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-gold-brooches-a-22233",
+      "history": [
+        21400.0
+      ]
+    },
+    "15400972157298": {
+      "title": "Burberry Beige Scarves A-22246",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-22246",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400972124530": {
+      "title": "Burberry Apparel A-22268",
+      "price_jpy": 12000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-apparel-a-22268",
+      "history": [
+        12000.0
+      ]
+    },
+    "15400972091762": {
+      "title": "Burberry Beige Umbrellas A-22232",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-umbrellas-a-22232",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400972058994": {
+      "title": "Burberry Apparel A-22238",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-apparel-a-22238",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400972026226": {
+      "title": "Saint Laurent Black Scarves A-22252",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-black-scarves-a-22252",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400971993458": {
+      "title": "Burberry Brown Scarves A-22249",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-brown-scarves-a-22249",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400971960690": {
+      "title": "Burberry Green Scarves A-22261",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-green-scarves-a-22261",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400982544754": {
+      "title": "Gucci A-22066",
+      "price_jpy": 19300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-a-22066",
+      "history": [
+        19300.0
+      ]
+    },
+    "15400982511986": {
+      "title": "Louis Vuitton Handle Bags A-22067",
+      "price_jpy": 32100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-handle-bags-a-22067",
+      "history": [
+        32100.0
+      ]
+    },
+    "15400982479218": {
+      "title": "Celine Brown A-22065",
+      "price_jpy": 15200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-a-22065",
+      "history": [
+        15200.0
+      ]
+    },
+    "15400982446450": {
+      "title": "Burberry Beige Apparel A-22078",
+      "price_jpy": 9600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-apparel-a-22078",
+      "history": [
+        9600.0
+      ]
+    },
+    "15400982413682": {
+      "title": "Burberry Apparel A-22064",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-apparel-a-22064",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400982380914": {
+      "title": "Burberry Apparel A-22071",
+      "price_jpy": 14400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-apparel-a-22071",
+      "history": [
+        14400.0
+      ]
+    },
+    "15400982315378": {
+      "title": "Burberry Green Apparel A-22079",
+      "price_jpy": 11200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-green-apparel-a-22079",
+      "history": [
+        11200.0
+      ]
+    },
+    "15400982282610": {
+      "title": "Chanel Gold Small goods A-22097",
+      "price_jpy": 42800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-gold-small-goods-a-22097",
+      "history": [
+        42800.0
+      ]
+    },
+    "15400982249842": {
+      "title": "Burberry Green Apparel A-22077",
+      "price_jpy": 10400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-green-apparel-a-22077",
+      "history": [
+        10400.0
+      ]
+    },
+    "15400982184306": {
+      "title": "Burberry Beige Apparel A-22068",
+      "price_jpy": 12800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-apparel-a-22068",
+      "history": [
+        12800.0
+      ]
+    },
+    "15400981266802": {
+      "title": "Chanel Black Wallets A-22100",
+      "price_jpy": 41300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-wallets-a-22100",
+      "history": [
+        41300.0
+      ]
+    },
+    "15400981168498": {
+      "title": "Chanel Multicolor Scarves A-22125",
+      "price_jpy": 21400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-multicolor-scarves-a-22125",
+      "history": [
+        21400.0
+      ]
+    },
+    "15400981102962": {
+      "title": "Burberry Navy Small goods A-22122",
+      "price_jpy": 16000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-small-goods-a-22122",
+      "history": [
+        16000.0
+      ]
+    },
+    "15400981070194": {
+      "title": "Prada Silver Small goods A-22118",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-silver-small-goods-a-22118",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400981037426": {
+      "title": "Louis Vuitton Brown Small goods A-22104",
+      "price_jpy": 5300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-small-goods-a-22104",
+      "history": [
+        5300.0
+      ]
+    },
+    "15400981004658": {
+      "title": "Dior Navy Tote Bags A-22109",
+      "price_jpy": 133500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-navy-tote-bags-a-22109",
+      "history": [
+        133500.0
+      ]
+    },
+    "15400980971890": {
+      "title": "Dior Gray Tote Bags A-22107",
+      "price_jpy": 123800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-gray-tote-bags-a-22107",
+      "history": [
+        123800.0
+      ]
+    },
+    "15400980939122": {
+      "title": "Saint Laurent Red Scarves A-22133",
+      "price_jpy": 13000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-red-scarves-a-22133",
+      "history": [
+        13000.0
+      ]
+    },
+    "15400980906354": {
+      "title": "Burberry Beige Apparel A-22124",
+      "price_jpy": 21400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-apparel-a-22124",
+      "history": [
+        21400.0
+      ]
+    },
+    "15400980840818": {
+      "title": "Prada Black Handle Bags A-22113",
+      "price_jpy": 33600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-black-handle-bags-a-22113",
+      "history": [
+        33600.0
+      ]
+    },
+    "15400980808050": {
+      "title": "Prada Beige Handle Bags A-22115",
+      "price_jpy": 30600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-beige-handle-bags-a-22115",
+      "history": [
+        30600.0
+      ]
+    },
+    "15400980742514": {
+      "title": "Ferragamo Gold Earrings A-22121",
+      "price_jpy": 9200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-gold-earrings-a-22121",
+      "history": [
+        9200.0
+      ]
+    },
+    "15400980709746": {
+      "title": "Dior Gold Small goods A-22120",
+      "price_jpy": 3800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-gold-small-goods-a-22120",
+      "history": [
+        3800.0
+      ]
+    },
+    "15400980676978": {
+      "title": "Celine Gold Small goods A-22123",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-small-goods-a-22123",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400980644210": {
+      "title": "Dior Brown Apparel A-22132",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-brown-apparel-a-22132",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400979399026": {
+      "title": "Louis Vuitton Brown Wallets A-22158",
+      "price_jpy": 35100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-wallets-a-22158",
+      "history": [
+        35100.0
+      ]
+    },
+    "15400979366258": {
+      "title": "Louis Vuitton Purple Wallets A-22144",
+      "price_jpy": 27500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-purple-wallets-a-22144",
+      "history": [
+        27500.0
+      ]
+    },
+    "15400979300722": {
+      "title": "Louis Vuitton Brown Wallets A-22168",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-wallets-a-22168",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400979267954": {
+      "title": "Fendi Brown Travel Bags A-22164",
+      "price_jpy": 33600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-travel-bags-a-22164",
+      "history": [
+        33600.0
+      ]
+    },
+    "15400979235186": {
+      "title": "Hermes Black Handle Bags A-22167",
+      "price_jpy": 119200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/hermes-black-handle-bags-a-22167",
+      "history": [
+        119200.0
+      ]
+    },
+    "15400979202418": {
+      "title": "Louis Vuitton Brown Wallets A-22160",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-wallets-a-22160",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400979169650": {
+      "title": "Louis Vuitton Multicolor Wallets A-22163",
+      "price_jpy": 16000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-multicolor-wallets-a-22163",
+      "history": [
+        16000.0
+      ]
+    },
+    "15400979104114": {
+      "title": "Saint Laurent Black A-22154",
+      "price_jpy": 26000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-black-a-22154",
+      "history": [
+        26000.0
+      ]
+    },
+    "15400979071346": {
+      "title": "Loewe Beige Shoulder Bags A-22156",
+      "price_jpy": 42800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/loewe-beige-shoulder-bags-a-22156",
+      "history": [
+        42800.0
+      ]
+    },
+    "15400979005810": {
+      "title": "Fendi Gray Shoulder Bags A-22146",
+      "price_jpy": 48900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-gray-shoulder-bags-a-22146",
+      "history": [
+        48900.0
+      ]
+    },
+    "15400978940274": {
+      "title": "Chanel Red Scarves A-22142",
+      "price_jpy": 21400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-red-scarves-a-22142",
+      "history": [
+        21400.0
+      ]
+    },
+    "15400978874738": {
+      "title": "Prada Black Handle Bags A-22157",
+      "price_jpy": 30600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-black-handle-bags-a-22157",
+      "history": [
+        30600.0
+      ]
+    },
+    "15400978809202": {
+      "title": "Prada Black Shoulder Bags A-22169",
+      "price_jpy": 39700.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-black-shoulder-bags-a-22169",
+      "history": [
+        39700.0
+      ]
+    },
+    "15400978776434": {
+      "title": "Fendi Brown Shoulder Bags A-22148",
+      "price_jpy": 38200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-shoulder-bags-a-22148",
+      "history": [
+        38200.0
+      ]
+    },
+    "15400978743666": {
+      "title": "Chanel Gold Earrings A-22153",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-gold-earrings-a-22153",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400978678130": {
+      "title": "Louis Vuitton Navy Handle Bags A-22143",
+      "price_jpy": 50400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-navy-handle-bags-a-22143",
+      "history": [
+        50400.0
+      ]
+    },
+    "15400978645362": {
+      "title": "Burberry Apparel A-22140",
+      "price_jpy": 6900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-apparel-a-22140",
+      "history": [
+        6900.0
+      ]
+    },
+    "15400978612594": {
+      "title": "Celine Brown Pouches A-22155",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-pouches-a-22155",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400978579826": {
+      "title": "Louis Vuitton Yellow Handle Bags A-22149",
+      "price_jpy": 39700.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-yellow-handle-bags-a-22149",
+      "history": [
+        39700.0
+      ]
+    },
+    "15400978547058": {
+      "title": "Prada Brown Handle Bags A-22159",
+      "price_jpy": 62600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-brown-handle-bags-a-22159",
+      "history": [
+        62600.0
+      ]
+    },
+    "15400977465714": {
+      "title": "Chanel Black Wallets A-22189",
+      "price_jpy": 42800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-wallets-a-22189",
+      "history": [
+        42800.0
+      ]
+    },
+    "15400977367410": {
+      "title": "Louis Vuitton Multicolor Small goods A-22205",
+      "price_jpy": 19900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-multicolor-small-goods-a-22205",
+      "history": [
+        19900.0
+      ]
+    },
+    "15400977334642": {
+      "title": "Louis Vuitton Brown Wallets A-22176",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-wallets-a-22176",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400977301874": {
+      "title": "Louis Vuitton Brown Small goods A-22175",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-small-goods-a-22175",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400977269106": {
+      "title": "Louis Vuitton Brown Wallets A-22174",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-wallets-a-22174",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400986804594": {
+      "title": "Louis Vuitton Brown Small goods A-21825",
+      "price_jpy": 14500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-small-goods-a-21825",
+      "history": [
+        14500.0
+      ]
+    },
+    "15400986771826": {
+      "title": "Louis Vuitton Brown Small goods A-21826",
+      "price_jpy": 19900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-small-goods-a-21826",
+      "history": [
+        19900.0
+      ]
+    },
+    "15400986706290": {
+      "title": "Fendi Brown Wallets A-21830",
+      "price_jpy": 8400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-wallets-a-21830",
+      "history": [
+        8400.0
+      ]
+    },
+    "15400986673522": {
+      "title": "Gucci Black Small goods A-21827",
+      "price_jpy": 24400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-black-small-goods-a-21827",
+      "history": [
+        24400.0
+      ]
+    },
+    "15400986640754": {
+      "title": "Fendi Brown Wallets A-21831",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-wallets-a-21831",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400986607986": {
+      "title": "Louis Vuitton Brown A-21823",
+      "price_jpy": 8400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-a-21823",
+      "history": [
+        8400.0
+      ]
+    },
+    "15400986575218": {
+      "title": "Celine Gold Necklaces A-21834",
+      "price_jpy": 19900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-necklaces-a-21834",
+      "history": [
+        19900.0
+      ]
+    },
+    "15400986542450": {
+      "title": "Gucci Gold Small goods A-21837",
+      "price_jpy": 18300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-gold-small-goods-a-21837",
+      "history": [
+        18300.0
+      ]
+    },
+    "15400985690482": {
+      "title": "Burberry Black Scarves A-21854",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-black-scarves-a-21854",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400985592178": {
+      "title": "Burberry Beige Scarves A-21853",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21853",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985559410": {
+      "title": "Gucci Gold Small goods A-21847",
+      "price_jpy": 8400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-gold-small-goods-a-21847",
+      "history": [
+        8400.0
+      ]
+    },
+    "15400985526642": {
+      "title": "Burberry Beige Scarves A-21848",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21848",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400985493874": {
+      "title": "Fendi Brown Tote Bags A-21840",
+      "price_jpy": 21400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-tote-bags-a-21840",
+      "history": [
+        21400.0
+      ]
+    },
+    "15400985461106": {
+      "title": "Burberry Navy Scarves A-21851",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21851",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985428338": {
+      "title": "Celine Gold Small goods A-21842",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-small-goods-a-21842",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985395570": {
+      "title": "Burberry Gray Scarves A-21859",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-gray-scarves-a-21859",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985362802": {
+      "title": "Burberry Beige Scarves A-21855",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21855",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985330034": {
+      "title": "Loewe Brown Handle Bags A-21845",
+      "price_jpy": 27500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/loewe-brown-handle-bags-a-21845",
+      "history": [
+        27500.0
+      ]
+    },
+    "15400985297266": {
+      "title": "Burberry Navy Scarves A-21858",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21858",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985264498": {
+      "title": "Burberry Navy Scarves A-21852",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21852",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985231730": {
+      "title": "Celine Gold A-21841",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-a-21841",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985198962": {
+      "title": "Burberry Navy Scarves A-21856",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21856",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985166194": {
+      "title": "Ferragamo Gold Earrings A-21849",
+      "price_jpy": 6900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-gold-earrings-a-21849",
+      "history": [
+        6900.0
+      ]
+    },
+    "15400985133426": {
+      "title": "Burberry Beige Scarves A-21850",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21850",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985067890": {
+      "title": "Burberry Navy Scarves A-21857",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21857",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400985035122": {
+      "title": "Fendi Brown Wallets A-21843",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-wallets-a-21843",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400984215922": {
+      "title": "Burberry Beige Scarves A-21873",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21873",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400984084850": {
+      "title": "Burberry Beige Scarves A-21866",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21866",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400984052082": {
+      "title": "Dior Multicolor Scarves A-21864",
+      "price_jpy": 21400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-multicolor-scarves-a-21864",
+      "history": [
+        21400.0
+      ]
+    },
+    "15400984019314": {
+      "title": "Burberry Navy Scarves A-21876",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21876",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400983986546": {
+      "title": "Louis Vuitton Shoulder Bags A-22053",
+      "price_jpy": 16000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-shoulder-bags-a-22053",
+      "history": [
+        16000.0
+      ]
+    },
+    "15400983953778": {
+      "title": "Burberry Navy Scarves A-21870",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21870",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400983921010": {
+      "title": "Burberry Navy Scarves A-21872",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21872",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400983888242": {
+      "title": "Burberry Gray Scarves A-21867",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-gray-scarves-a-21867",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400983855474": {
+      "title": "Fendi Green Scarves A-21862",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-green-scarves-a-21862",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400983822706": {
+      "title": "Burberry Beige Scarves A-21865",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21865",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400983757170": {
+      "title": "Burberry Beige Scarves A-21868",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21868",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400983724402": {
+      "title": "Burberry Navy Scarves A-21871",
+      "price_jpy": 8400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21871",
+      "history": [
+        8400.0
+      ]
+    },
+    "15400983691634": {
+      "title": "Burberry Beige Scarves A-21874",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21874",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400983658866": {
+      "title": "Burberry Navy Scarves A-21875",
+      "price_jpy": 11500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-navy-scarves-a-21875",
+      "history": [
+        11500.0
+      ]
+    },
+    "15400983626098": {
+      "title": "Burberry Beige Scarves A-21869",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-scarves-a-21869",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400983593330": {
+      "title": "Burberry Gray Scarves A-21860",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-gray-scarves-a-21860",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400983560562": {
+      "title": "Louis Vuitton Brown Wallets A-22057",
+      "price_jpy": 24100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-wallets-a-22057",
+      "history": [
+        24100.0
+      ]
+    },
+    "15400982839666": {
+      "title": "Chanel Silver Brooches A-22098",
+      "price_jpy": 45800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-silver-brooches-a-22098",
+      "history": [
+        45800.0
+      ]
+    },
+    "15400982774130": {
+      "title": "Celine Brown Shoulder Bags A-22072",
+      "price_jpy": 44900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-shoulder-bags-a-22072",
+      "history": [
+        44900.0
+      ]
+    },
+    "15400982741362": {
+      "title": "Celine Black Tote Bags A-22069",
+      "price_jpy": 48100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-black-tote-bags-a-22069",
+      "history": [
+        48100.0
+      ]
+    },
+    "15400982675826": {
+      "title": "Celine Brown Tote Bags A-22070",
+      "price_jpy": 43300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-a-22070",
+      "history": [
+        43300.0
+      ]
+    },
+    "15400982643058": {
+      "title": "Chanel Green Handle Bags A-22099",
+      "price_jpy": 36700.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-green-handle-bags-a-22099",
+      "history": [
+        36700.0
+      ]
+    },
+    "15400982610290": {
+      "title": "Saint Laurent Shoulder Bags A-22062",
+      "price_jpy": 30500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-shoulder-bags-a-22062",
+      "history": [
+        30500.0
+      ]
+    },
+    "15400982577522": {
+      "title": "Chanel Black Shoes A-22063",
+      "price_jpy": 36900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-shoes-a-22063",
+      "history": [
+        36900.0
+      ]
+    },
+    "15400995193202": {
+      "title": "Loewe Beige Wallets A-19971",
+      "price_jpy": 19900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/loewe-beige-wallets-a-19971",
+      "history": [
+        19900.0
+      ]
+    },
+    "15400991490418": {
+      "title": "Dior Brown Travel Bags A-20517",
+      "price_jpy": 45000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-brown-travel-bags-a-20517",
+      "history": [
+        45000.0
+      ]
+    },
+    "15400991457650": {
+      "title": "Saint Laurent Gold Earrings A-20276",
+      "price_jpy": 25700.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-gold-earrings-a-20276",
+      "history": [
+        25700.0
+      ]
+    },
+    "15400991392114": {
+      "title": "Gucci Beige Tote Bags A-21147",
+      "price_jpy": 32100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-beige-tote-bags-a-21147",
+      "history": [
+        32100.0
+      ]
+    },
+    "15400991359346": {
+      "title": "Coach Multicolor Shoulder Bags A-21546",
+      "price_jpy": 5300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/coach-multicolor-shoulder-bags-a-21546",
+      "history": [
+        5300.0
+      ]
+    },
+    "15400991326578": {
+      "title": "Coach Beige Shoulder Bags A-21574",
+      "price_jpy": 5300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/coach-beige-shoulder-bags-a-21574",
+      "history": [
+        5300.0
+      ]
+    },
+    "15400991293810": {
+      "title": "Dior Earrings A-20265",
+      "price_jpy": 28900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-earrings-a-20265",
+      "history": [
+        28900.0
+      ]
+    },
+    "15400991261042": {
+      "title": "Fendi Black Travel Bags A-21141",
+      "price_jpy": 39700.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-black-travel-bags-a-21141",
+      "history": [
+        39700.0
+      ]
+    },
+    "15400991228274": {
+      "title": "Burberry Apparel A-20263",
+      "price_jpy": 15000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-apparel-a-20263",
+      "history": [
+        15000.0
+      ]
+    },
+    "15400991195506": {
+      "title": "Coach Navy Tote Bags A-21570",
+      "price_jpy": 6300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/coach-navy-tote-bags-a-21570",
+      "history": [
+        6300.0
+      ]
+    },
+    "15400991162738": {
+      "title": "Dior Small goods A-20264",
+      "price_jpy": 24100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-small-goods-a-20264",
+      "history": [
+        24100.0
+      ]
+    },
+    "15400991129970": {
+      "title": "Vivienne Westwood Gold Necklaces A-21102",
+      "price_jpy": 14500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/vivienne-westwood-gold-necklaces-a-21102",
+      "history": [
+        14500.0
+      ]
+    },
+    "15400991097202": {
+      "title": "Coach Beige Shoulder Bags A-21583",
+      "price_jpy": 5300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/coach-beige-shoulder-bags-a-21583",
+      "history": [
+        5300.0
+      ]
+    },
+    "15400991064434": {
+      "title": "Dior Earrings A-20266",
+      "price_jpy": 28900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-earrings-a-20266",
+      "history": [
+        28900.0
+      ]
+    },
+    "15400990966130": {
+      "title": "Ferragamo Gold Necklaces A-21005",
+      "price_jpy": 16000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-gold-necklaces-a-21005",
+      "history": [
+        16000.0
+      ]
+    },
+    "15400990933362": {
+      "title": "Celine Gold Necklaces A-21384",
+      "price_jpy": 25700.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-necklaces-a-21384",
+      "history": [
+        25700.0
+      ]
+    },
+    "15400990900594": {
+      "title": "Hermes Brown Wallets A-20262",
+      "price_jpy": 24100.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/hermes-brown-wallets-a-20262",
+      "history": [
+        24100.0
+      ]
+    },
+    "15400990867826": {
+      "title": "Louis Vuitton Gold Small goods A-21379",
+      "price_jpy": 28800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-gold-small-goods-a-21379",
+      "history": [
+        28800.0
+      ]
+    },
+    "15400990835058": {
+      "title": "Louis Vuitton Gold Earrings A-21598",
+      "price_jpy": 36700.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-gold-earrings-a-21598",
+      "history": [
+        36700.0
+      ]
+    },
+    "15400990802290": {
+      "title": "Prada Pouches A-21149",
+      "price_jpy": 13000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-pouches-a-21149",
+      "history": [
+        13000.0
+      ]
+    },
+    "15400990736754": {
+      "title": "Prada Gold Necklaces A-21551",
+      "price_jpy": 18300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-gold-necklaces-a-21551",
+      "history": [
+        18300.0
+      ]
+    },
+    "15400989131122": {
+      "title": "Dior Beige Wallets A-21684",
+      "price_jpy": 22500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-beige-wallets-a-21684",
+      "history": [
+        22500.0
+      ]
+    },
+    "15400989000050": {
+      "title": "Gucci Gold Small goods A-21623",
+      "price_jpy": 18300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-gold-small-goods-a-21623",
+      "history": [
+        18300.0
+      ]
+    },
+    "15400988967282": {
+      "title": "Fendi Brown Handle Bags A-21794",
+      "price_jpy": 62600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-handle-bags-a-21794",
+      "history": [
+        62600.0
+      ]
+    },
+    "15400988934514": {
+      "title": "Louis Vuitton Brown Handle Bags A-21771",
+      "price_jpy": 61000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-handle-bags-a-21771",
+      "history": [
+        61000.0
+      ]
+    },
+    "15400988901746": {
+      "title": "Louis Vuitton Brown Handle Bags A-21805",
+      "price_jpy": 123600.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-handle-bags-a-21805",
+      "history": [
+        123600.0
+      ]
+    },
+    "15400988836210": {
+      "title": "Chanel Brown Backpacks A-21803",
+      "price_jpy": 35400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chanel-brown-backpacks-a-21803",
+      "history": [
+        35400.0
+      ]
+    },
+    "15400988803442": {
+      "title": "Louis Vuitton Brown Handle Bags A-21818",
+      "price_jpy": 108400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-handle-bags-a-21818",
+      "history": [
+        108400.0
+      ]
+    },
+    "15400988737906": {
+      "title": "Louis Vuitton Brown Shoulder Bags A-21785",
+      "price_jpy": 67500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-a-21785",
+      "history": [
+        67500.0
+      ]
+    },
+    "15400988705138": {
+      "title": "Gucci Brown Shoulder Bags A-21801",
+      "price_jpy": 44200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-shoulder-bags-a-21801",
+      "history": [
+        44200.0
+      ]
+    },
+    "15400988672370": {
+      "title": "Gucci Beige Shoulder Bags A-21700",
+      "price_jpy": 43300.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-beige-shoulder-bags-a-21700",
+      "history": [
+        43300.0
+      ]
+    },
+    "15400988639602": {
+      "title": "Prada Beige Tote Bags A-21775",
+      "price_jpy": 41800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-beige-tote-bags-a-21775",
+      "history": [
+        41800.0
+      ]
+    },
+    "15400988606834": {
+      "title": "Celine Brown Handle Bags A-21796",
+      "price_jpy": 44200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-handle-bags-a-21796",
+      "history": [
+        44200.0
+      ]
+    },
+    "15400988574066": {
+      "title": "Celine Brown Shoulder Bags A-21783",
+      "price_jpy": 40200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-shoulder-bags-a-21783",
+      "history": [
+        40200.0
+      ]
+    },
+    "15400988541298": {
+      "title": "Prada Blue Tote Bags A-21817",
+      "price_jpy": 79500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-blue-tote-bags-a-21817",
+      "history": [
+        79500.0
+      ]
+    },
+    "15400988508530": {
+      "title": "Louis Vuitton Brown Handle Bags A-21793",
+      "price_jpy": 64200.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-handle-bags-a-21793",
+      "history": [
+        64200.0
+      ]
+    },
+    "15400988475762": {
+      "title": "Celine Gold Earrings A-21625",
+      "price_jpy": 14500.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-earrings-a-21625",
+      "history": [
+        14500.0
+      ]
+    },
+    "15400988442994": {
+      "title": "Celine Gold Earrings A-21621",
+      "price_jpy": 19900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gold-earrings-a-21621",
+      "history": [
+        19900.0
+      ]
+    },
+    "15400988410226": {
+      "title": "Burberry Scarves A-21634",
+      "price_jpy": 9900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-scarves-a-21634",
+      "history": [
+        9900.0
+      ]
+    },
+    "15400988311922": {
+      "title": "Saint Laurent Gold Earrings A-21624",
+      "price_jpy": 22900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-gold-earrings-a-21624",
+      "history": [
+        22900.0
+      ]
+    },
+    "15400987165042": {
+      "title": "Fendi Brown Handle Bags A-21828",
+      "price_jpy": 21400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-handle-bags-a-21828",
+      "history": [
+        21400.0
+      ]
+    },
+    "15400987132274": {
+      "title": "Fendi Brown Wallets A-21832",
+      "price_jpy": 6900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-wallets-a-21832",
+      "history": [
+        6900.0
+      ]
+    },
+    "15400987066738": {
+      "title": "Fendi Brown Tote Bags A-21836",
+      "price_jpy": 51900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-tote-bags-a-21836",
+      "history": [
+        51900.0
+      ]
+    },
+    "15400987033970": {
+      "title": "Fendi Black Small goods A-21829",
+      "price_jpy": 13000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-black-small-goods-a-21829",
+      "history": [
+        13000.0
+      ]
+    },
+    "15400987001202": {
+      "title": "Hermes Gray Tote Bags A-21820",
+      "price_jpy": 22900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/hermes-gray-tote-bags-a-21820",
+      "history": [
+        22900.0
+      ]
+    },
+    "15400986968434": {
+      "title": "Hermes Black Tote Bags A-21821",
+      "price_jpy": 21400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/hermes-black-tote-bags-a-21821",
+      "history": [
+        21400.0
+      ]
+    },
+    "15400986935666": {
+      "title": "Fendi Gold Small goods A-21838",
+      "price_jpy": 19900.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-gold-small-goods-a-21838",
+      "history": [
+        19900.0
+      ]
+    },
+    "15400986902898": {
+      "title": "Celine Brown Tote Bags A-21839",
+      "price_jpy": 47400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-a-21839",
+      "history": [
+        47400.0
+      ]
+    },
+    "15400986870130": {
+      "title": "Fendi Brown Wallets A-21835",
+      "price_jpy": 8400.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-wallets-a-21835",
+      "history": [
+        8400.0
+      ]
+    },
+    "15400986837362": {
+      "title": "Louis Vuitton Brown Small goods A-21824",
+      "price_jpy": 16000.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-small-goods-a-21824",
+      "history": [
+        16000.0
+      ]
+    },
     "15400906424690": {
       "title": "Gucci Beige Shoulder Bags MH-462",
       "price_jpy": 16301.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-beige-shoulder-bags-mh-462",
       "history": [
+        16301.0,
         16301.0
       ]
     },
@@ -14,6 +1775,7 @@
       "price_jpy": 22011.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-red-handle-bags-mh-461",
       "history": [
+        22011.0,
         22011.0
       ]
     },
@@ -22,6 +1784,7 @@
       "price_jpy": 18918.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-black-shoulder-bags-mh-460",
       "history": [
+        18918.0,
         18918.0
       ]
     },
@@ -30,6 +1793,7 @@
       "price_jpy": 9200.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-black-pouches-mh-459",
       "history": [
+        9200.0,
         9200.0
       ]
     },
@@ -38,6 +1802,7 @@
       "price_jpy": 11500.0,
       "url": "https://8ythrr-ay.myshopify.com/products/etro-brown-handle-bags-mh-458",
       "history": [
+        11500.0,
         11500.0
       ]
     },
@@ -46,6 +1811,7 @@
       "price_jpy": 20125.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-handle-bags-mh-457",
       "history": [
+        20125.0,
         20125.0
       ]
     },
@@ -54,6 +1820,7 @@
       "price_jpy": 33810.0,
       "url": "https://8ythrr-ay.myshopify.com/products/dior-navy-handle-bags-mh-456",
       "history": [
+        33810.0,
         33810.0
       ]
     },
@@ -62,6 +1829,7 @@
       "price_jpy": 23345.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-mh-455",
       "history": [
+        23345.0,
         23345.0
       ]
     },
@@ -70,6 +1838,7 @@
       "price_jpy": 5750.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bottega-veneta-black-mh-454",
       "history": [
+        5750.0,
         5750.0
       ]
     },
@@ -78,6 +1847,7 @@
       "price_jpy": 23345.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-tote-bags-mh-453",
       "history": [
+        23345.0,
         23345.0
       ]
     },
@@ -86,6 +1856,7 @@
       "price_jpy": 48300.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-handle-bags-mh-452",
       "history": [
+        48300.0,
         48300.0
       ]
     },
@@ -94,6 +1865,7 @@
       "price_jpy": 45080.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-handle-bags-mh-451",
       "history": [
+        45080.0,
         45080.0
       ]
     },
@@ -102,6 +1874,7 @@
       "price_jpy": 112700.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-shoulder-bags-mh-450",
       "history": [
+        112700.0,
         112700.0
       ]
     },
@@ -110,6 +1883,7 @@
       "price_jpy": 15698.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-beige-handle-bags-mh-449",
       "history": [
+        15698.0,
         15698.0
       ]
     },
@@ -118,6 +1892,7 @@
       "price_jpy": 13800.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-black-shoulder-bags-mh-448",
       "history": [
+        13800.0,
         13800.0
       ]
     },
@@ -126,6 +1901,7 @@
       "price_jpy": 45402.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-travel-bags-mh-447",
       "history": [
+        45402.0,
         45402.0
       ]
     },
@@ -134,6 +1910,7 @@
       "price_jpy": 13800.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-green-tote-bags-mh-446",
       "history": [
+        13800.0,
         13800.0
       ]
     },
@@ -142,6 +1919,7 @@
       "price_jpy": 20677.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-mh-445",
       "history": [
+        20677.0,
         20677.0
       ]
     },
@@ -150,6 +1928,7 @@
       "price_jpy": 8510.0,
       "url": "https://8ythrr-ay.myshopify.com/products/chloe-brown-shoulder-bags-mh-444",
       "history": [
+        8510.0,
         8510.0
       ]
     },
@@ -158,6 +1937,7 @@
       "price_jpy": 15094.0,
       "url": "https://8ythrr-ay.myshopify.com/products/prada-green-backpacks-mh-443",
       "history": [
+        15094.0,
         15094.0
       ]
     },
@@ -166,6 +1946,7 @@
       "price_jpy": 17106.0,
       "url": "https://8ythrr-ay.myshopify.com/products/hermes-black-handle-bags-mh-442",
       "history": [
+        17106.0,
         17106.0,
         17106.0
       ]
@@ -176,6 +1957,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/givenchy-bordeaux-shoulder-bags-mh-441",
       "history": [
         8050.0,
+        8050.0,
         8050.0
       ]
     },
@@ -184,6 +1966,7 @@
       "price_jpy": 25013.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-tote-bags-mh-440",
       "history": [
+        25013.0,
         25013.0,
         25013.0
       ]
@@ -194,6 +1977,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-mh-439",
       "history": [
         13800.0,
+        13800.0,
         13800.0
       ]
     },
@@ -202,6 +1986,7 @@
       "price_jpy": 17106.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-handle-bags-mh-438",
       "history": [
+        17106.0,
         17106.0,
         17106.0
       ]
@@ -212,6 +1997,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-yellow-handle-bags-mh-437",
       "history": [
         26680.0,
+        26680.0,
         26680.0
       ]
     },
@@ -220,6 +2006,7 @@
       "price_jpy": 21011.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-yellow-handle-bags-mh-436",
       "history": [
+        21011.0,
         21011.0,
         21011.0
       ]
@@ -230,6 +2017,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-mh-435",
       "history": [
         28848.0,
+        28848.0,
         28848.0
       ]
     },
@@ -238,6 +2026,7 @@
       "price_jpy": 21344.0,
       "url": "https://8ythrr-ay.myshopify.com/products/chanel-pink-handle-bags-mh-434",
       "history": [
+        21344.0,
         21344.0,
         21344.0
       ]
@@ -248,6 +2037,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/prada-green-pouches-mh-433",
       "history": [
         13800.0,
+        13800.0,
         13800.0
       ]
     },
@@ -256,6 +2046,7 @@
       "price_jpy": 17710.0,
       "url": "https://8ythrr-ay.myshopify.com/products/loewe-brown-shoulder-bags-mh-432",
       "history": [
+        17710.0,
         17710.0,
         17710.0
       ]
@@ -266,6 +2057,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/longchamp-red-tote-bags-mh-431",
       "history": [
         12650.0,
+        12650.0,
         12650.0
       ]
     },
@@ -274,6 +2066,7 @@
       "price_jpy": 14289.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-scarves-mh-430",
       "history": [
+        14289.0,
         14289.0,
         14289.0
       ]
@@ -284,6 +2077,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/dior-brown-scarves-mh-429",
       "history": [
         16704.0,
+        16704.0,
         16704.0
       ]
     },
@@ -292,6 +2086,7 @@
       "price_jpy": 26692.0,
       "url": "https://8ythrr-ay.myshopify.com/products/coach-bordeaux-shoulder-bags-mh-428",
       "history": [
+        26692.0,
         26692.0,
         26692.0,
         26692.0
@@ -304,6 +2099,7 @@
       "history": [
         42464.0,
         42464.0,
+        42464.0,
         42464.0
       ]
     },
@@ -312,6 +2108,7 @@
       "price_jpy": 20625.0,
       "url": "https://8ythrr-ay.myshopify.com/products/longchamp-green-handle-bags-mh-426",
       "history": [
+        20625.0,
         20625.0,
         20625.0,
         20625.0
@@ -324,6 +2121,7 @@
       "history": [
         30331.0,
         30331.0,
+        30331.0,
         30331.0
       ]
     },
@@ -332,6 +2130,7 @@
       "price_jpy": 35184.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-black-handle-bags-mh-424",
       "history": [
+        35184.0,
         35184.0,
         35184.0,
         35184.0
@@ -344,6 +2143,7 @@
       "history": [
         36398.0,
         36398.0,
+        36398.0,
         36398.0
       ]
     },
@@ -352,6 +2152,7 @@
       "price_jpy": 30331.0,
       "url": "https://8ythrr-ay.myshopify.com/products/givenchy-white-shoulder-bags-mh-422",
       "history": [
+        30331.0,
         30331.0,
         30331.0,
         30331.0
@@ -364,6 +2165,7 @@
       "history": [
         29361.0,
         29361.0,
+        29361.0,
         29361.0
       ]
     },
@@ -372,6 +2174,7 @@
       "price_jpy": 36398.0,
       "url": "https://8ythrr-ay.myshopify.com/products/coach-brown-handle-bags-mh-420",
       "history": [
+        36398.0,
         36398.0,
         36398.0,
         36398.0
@@ -384,6 +2187,7 @@
       "history": [
         30331.0,
         30331.0,
+        30331.0,
         30331.0
       ]
     },
@@ -392,6 +2196,7 @@
       "price_jpy": 7280.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-scarves-mh-418",
       "history": [
+        7280.0,
         7280.0,
         7280.0,
         7280.0,
@@ -406,6 +2211,7 @@
         30331.0,
         30331.0,
         30331.0,
+        30331.0,
         30331.0
       ]
     },
@@ -414,6 +2220,7 @@
       "price_jpy": 27905.0,
       "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-black-shoulder-bags-mh-416",
       "history": [
+        27905.0,
         27905.0,
         27905.0,
         27905.0,
@@ -428,6 +2235,7 @@
         24265.0,
         24265.0,
         24265.0,
+        24265.0,
         24265.0
       ]
     },
@@ -436,6 +2244,7 @@
       "price_jpy": 6066.0,
       "url": "https://8ythrr-ay.myshopify.com/products/ralph-lauren-red-tote-bags-mh-414",
       "history": [
+        6066.0,
         6066.0,
         6066.0,
         6066.0,
@@ -450,6 +2259,7 @@
         30331.0,
         30331.0,
         30331.0,
+        30331.0,
         30331.0
       ]
     },
@@ -461,6 +2271,7 @@
         24265.0,
         24265.0,
         24265.0,
+        24265.0,
         24265.0
       ]
     },
@@ -469,6 +2280,7 @@
       "price_jpy": 14559.0,
       "url": "https://8ythrr-ay.myshopify.com/products/diesel-beige-tote-bags-mh-411",
       "history": [
+        14559.0,
         14559.0,
         14559.0,
         14559.0,
@@ -485,6 +2297,7 @@
         19412.0,
         19412.0,
         19412.0,
+        19412.0,
         19412.0
       ]
     },
@@ -493,6 +2306,7 @@
       "price_jpy": 30331.0,
       "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-black-shoulder-bags-mh-409",
       "history": [
+        30331.0,
         30331.0,
         30331.0,
         30331.0,
@@ -509,6 +2323,7 @@
         50957.0,
         50957.0,
         50957.0,
+        50957.0,
         50957.0
       ]
     },
@@ -517,6 +2332,7 @@
       "price_jpy": 30331.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-shoulder-bags-mh-407",
       "history": [
+        30331.0,
         30331.0,
         30331.0,
         30331.0,
@@ -533,6 +2349,7 @@
         46104.0,
         46104.0,
         46104.0,
+        46104.0,
         46104.0
       ]
     },
@@ -541,6 +2358,7 @@
       "price_jpy": 90994.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-pink-shoulder-bags-mh-405",
       "history": [
+        90994.0,
         90994.0,
         90994.0,
         90994.0,
@@ -557,6 +2375,7 @@
         94634.0,
         94634.0,
         94634.0,
+        94634.0,
         94634.0
       ]
     },
@@ -565,6 +2384,7 @@
       "price_jpy": 40572.0,
       "url": "https://8ythrr-ay.myshopify.com/products/chanel-gray-tote-bags-mh-403",
       "history": [
+        40572.0,
         40572.0,
         40572.0,
         40572.0,
