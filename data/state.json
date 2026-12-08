@@ -1,11 +1,68 @@
 {
   "initialized": true,
   "products": {
+    "15400280818034": {
+      "title": "Fendi Brown Scarves MH-418",
+      "price_jpy": 7280.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-scarves-mh-418",
+      "history": [
+        7280.0
+      ]
+    },
+    "15400248770930": {
+      "title": "Ferragamo Black Shoulder Bags MH-417",
+      "price_jpy": 30331.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-black-shoulder-bags-mh-417",
+      "history": [
+        30331.0
+      ]
+    },
+    "15400232124786": {
+      "title": "Ferragamo Black Shoulder Bags MH-416",
+      "price_jpy": 27905.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-black-shoulder-bags-mh-416",
+      "history": [
+        27905.0
+      ]
+    },
+    "15400226554226": {
+      "title": "Etro Multicolor Tote Bags MH-415",
+      "price_jpy": 24265.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/etro-multicolor-tote-bags-mh-415",
+      "history": [
+        24265.0
+      ]
+    },
+    "15400222458226": {
+      "title": "Ralph Lauren Red Tote Bags MH-414",
+      "price_jpy": 6066.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/ralph-lauren-red-tote-bags-mh-414",
+      "history": [
+        6066.0
+      ]
+    },
+    "15400221475186": {
+      "title": "Bally Black Handle Bags MH-413",
+      "price_jpy": 30331.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/bally-black-handle-bags-mh-413",
+      "history": [
+        30331.0
+      ]
+    },
+    "15400218591602": {
+      "title": "Unbranded Pink Necklaces MH-412",
+      "price_jpy": 24265.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/unbranded-pink-necklaces-mh-412",
+      "history": [
+        24265.0
+      ]
+    },
     "15400215216498": {
       "title": "Diesel Beige Tote Bags MH-411",
       "price_jpy": 14559.0,
       "url": "https://8ythrr-ay.myshopify.com/products/diesel-beige-tote-bags-mh-411",
       "history": [
+        14559.0,
         14559.0
       ]
     },
@@ -14,6 +71,7 @@
       "price_jpy": 19412.0,
       "url": "https://8ythrr-ay.myshopify.com/products/etro-multicolor-shoulder-bags-mh-410",
       "history": [
+        19412.0,
         19412.0
       ]
     },
@@ -22,6 +80,7 @@
       "price_jpy": 30331.0,
       "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-black-shoulder-bags-mh-409",
       "history": [
+        30331.0,
         30331.0
       ]
     },
@@ -30,6 +89,7 @@
       "price_jpy": 50957.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-navy-mh-408",
       "history": [
+        50957.0,
         50957.0
       ]
     },
@@ -38,6 +98,7 @@
       "price_jpy": 30331.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-shoulder-bags-mh-407",
       "history": [
+        30331.0,
         30331.0
       ]
     },
@@ -46,6 +107,7 @@
       "price_jpy": 46104.0,
       "url": "https://8ythrr-ay.myshopify.com/products/prada-black-handle-bags-mh-406",
       "history": [
+        46104.0,
         46104.0
       ]
     },
@@ -54,6 +116,7 @@
       "price_jpy": 90994.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-pink-shoulder-bags-mh-405",
       "history": [
+        90994.0,
         90994.0
       ]
     },
@@ -62,6 +125,7 @@
       "price_jpy": 94634.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-blue-shoulder-bags-mh-404",
       "history": [
+        94634.0,
         94634.0
       ]
     },
@@ -73,6 +137,7 @@
         40572.0,
         40572.0,
         40572.0,
+        40572.0,
         40572.0
       ]
     },
@@ -81,6 +146,7 @@
       "price_jpy": 36168.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-black-handle-bags-mh-336",
       "history": [
+        36168.0,
         36168.0,
         36168.0,
         36168.0,
@@ -101,6 +167,7 @@
         36168.0,
         36168.0,
         36168.0,
+        36168.0,
         36168.0
       ]
     },
@@ -109,6 +176,7 @@
       "price_jpy": 18817.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-blue-handle-bags-mh-334",
       "history": [
+        18817.0,
         18817.0,
         18817.0,
         18817.0,
@@ -129,6 +197,7 @@
         59570.0,
         59570.0,
         59570.0,
+        59570.0,
         59570.0
       ]
     },
@@ -137,6 +206,7 @@
       "price_jpy": 7872.0,
       "url": "https://8ythrr-ay.myshopify.com/products/seiko-gold-watches-mh-316",
       "history": [
+        7872.0,
         7872.0,
         7872.0,
         7872.0,
@@ -157,6 +227,7 @@
         8510.0,
         8510.0,
         8510.0,
+        8510.0,
         8510.0
       ]
     },
@@ -165,6 +236,7 @@
       "price_jpy": 4255.0,
       "url": "https://8ythrr-ay.myshopify.com/products/ricoh-gold-watches-mh-314",
       "history": [
+        4255.0,
         4255.0,
         4255.0,
         4255.0,
@@ -185,6 +257,7 @@
         2979.0,
         2979.0,
         2979.0,
+        2979.0,
         2979.0
       ]
     },
@@ -193,6 +266,7 @@
       "price_jpy": 18616.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-blue-tote-bags-mh-309",
       "history": [
+        18616.0,
         18616.0,
         18616.0,
         18616.0,
@@ -213,6 +287,7 @@
         46018.0,
         46018.0,
         46018.0,
+        46018.0,
         46018.0
       ]
     },
@@ -221,6 +296,7 @@
       "price_jpy": 8297.0,
       "url": "https://8ythrr-ay.myshopify.com/products/longchamp-white-handle-bags-mh-299",
       "history": [
+        8297.0,
         8297.0,
         8297.0,
         8297.0,
@@ -241,6 +317,7 @@
         20051.0,
         20051.0,
         20051.0,
+        20051.0,
         20051.0
       ]
     },
@@ -249,6 +326,7 @@
       "price_jpy": 18616.0,
       "url": "https://8ythrr-ay.myshopify.com/products/longchamp-navy-handle-bags-mh-293",
       "history": [
+        18616.0,
         18616.0,
         18616.0,
         18616.0,
@@ -269,6 +347,7 @@
         18616.0,
         18616.0,
         18616.0,
+        18616.0,
         18616.0
       ]
     },
@@ -277,6 +356,7 @@
       "price_jpy": 20051.0,
       "url": "https://8ythrr-ay.myshopify.com/products/longchamp-navy-handle-bags-mh-291",
       "history": [
+        20051.0,
         20051.0,
         20051.0,
         20051.0,
@@ -297,6 +377,7 @@
         20361.0,
         20361.0,
         20361.0,
+        20361.0,
         20361.0
       ]
     },
@@ -305,6 +386,7 @@
       "price_jpy": 35104.0,
       "url": "https://8ythrr-ay.myshopify.com/products/prada-blue-tote-bags-mh-277",
       "history": [
+        35104.0,
         35104.0,
         35104.0,
         35104.0,
@@ -325,6 +407,7 @@
         33359.0,
         33359.0,
         33359.0,
+        33359.0,
         33359.0
       ]
     },
@@ -333,6 +416,7 @@
       "price_jpy": 18616.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-beige-handle-bags-mh-273",
       "history": [
+        18616.0,
         18616.0,
         18616.0,
         18616.0,
@@ -353,6 +437,7 @@
         4681.0,
         4681.0,
         4681.0,
+        4681.0,
         4681.0
       ]
     },
@@ -361,6 +446,7 @@
       "price_jpy": 12765.0,
       "url": "https://8ythrr-ay.myshopify.com/products/balenciaga-blue-tote-bags-mh-262",
       "history": [
+        12765.0,
         12765.0,
         12765.0,
         12765.0,
@@ -381,6 +467,7 @@
         18616.0,
         18616.0,
         18616.0,
+        18616.0,
         18616.0
       ]
     },
@@ -389,6 +476,7 @@
       "price_jpy": 4681.0,
       "url": "https://8ythrr-ay.myshopify.com/products/kate-spade-green-shoulder-bags-mh-261",
       "history": [
+        4681.0,
         4681.0,
         4681.0,
         4681.0,
@@ -421,7 +509,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-red-tote-bags-mh-365",
       "history": [
         20125.0,
-        20125.0,
+        22770.0,
         22770.0,
         22770.0,
         22770.0,
@@ -438,8 +526,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-mh-209",
       "history": [
         13800.0,
-        13800.0,
         13973.0,
+        13800.0,
         13800.0,
         13800.0,
         13800.0,
@@ -455,8 +543,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-handle-bags-mh-246",
       "history": [
         34454.0,
-        34454.0,
         44965.0,
+        34454.0,
         34454.0,
         34454.0,
         34454.0,
@@ -472,8 +560,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-mh-295",
       "history": [
         20177.0,
-        20177.0,
         29325.0,
+        20177.0,
         20177.0,
         20177.0,
         20177.0,
@@ -489,8 +577,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-handle-bags-mh-300",
       "history": [
         30015.0,
-        30015.0,
         35190.0,
+        30015.0,
         30015.0,
         30015.0,
         30015.0,
@@ -506,8 +594,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-mh-307",
       "history": [
         13800.0,
-        13800.0,
         14490.0,
+        13800.0,
         13800.0,
         13800.0,
         13800.0,
@@ -540,7 +628,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-mh-401",
       "history": [
         32200.0,
-        32200.0,
+        37145.0,
         37145.0,
         37145.0,
         37145.0,
@@ -558,7 +646,7 @@
       "history": [
         13110.0,
         13110.0,
-        13110.0,
+        12127.0,
         12127.0,
         12127.0,
         12127.0,
@@ -575,7 +663,7 @@
       "history": [
         8970.0,
         8970.0,
-        8970.0,
+        8297.0,
         8297.0,
         8297.0,
         8297.0,
@@ -592,7 +680,7 @@
       "history": [
         8970.0,
         8970.0,
-        8970.0,
+        8297.0,
         8297.0,
         8297.0,
         8297.0,
@@ -609,7 +697,7 @@
       "history": [
         11960.0,
         11960.0,
-        11960.0,
+        11063.0,
         11063.0,
         11063.0,
         11063.0,
@@ -625,7 +713,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/prada-beige-tote-bags-mh-218",
       "history": [
         15295.0,
-        15295.0,
+        15525.0,
         15525.0,
         15525.0,
         15525.0,
@@ -642,8 +730,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-handle-bags-mh-217",
       "history": [
         27514.0,
-        27514.0,
         29325.0,
+        27514.0,
         27514.0,
         27514.0,
         27514.0,
@@ -660,7 +748,7 @@
       "history": [
         4830.0,
         4830.0,
-        4830.0,
+        4468.0,
         4468.0,
         4468.0,
         4468.0,
@@ -677,7 +765,7 @@
       "history": [
         12650.0,
         12650.0,
-        12650.0,
+        11701.0,
         11701.0,
         11701.0,
         11701.0,
@@ -694,7 +782,7 @@
       "history": [
         4830.0,
         4830.0,
-        4830.0,
+        4468.0,
         4468.0,
         4468.0,
         4468.0,
@@ -711,7 +799,7 @@
       "history": [
         4830.0,
         4830.0,
-        4830.0,
+        4468.0,
         4468.0,
         4468.0,
         4468.0,
@@ -728,7 +816,7 @@
       "history": [
         4830.0,
         4830.0,
-        4830.0,
+        4468.0,
         4468.0,
         4468.0,
         4468.0,
@@ -745,7 +833,7 @@
       "history": [
         18113.0,
         18113.0,
-        18113.0,
+        16754.0,
         16754.0,
         16754.0,
         16754.0,
@@ -762,7 +850,7 @@
       "history": [
         20125.0,
         20125.0,
-        20125.0,
+        18616.0,
         18616.0,
         18616.0,
         18616.0,
@@ -779,7 +867,7 @@
       "history": [
         50393.0,
         50393.0,
-        50393.0,
+        46614.0,
         46614.0,
         46614.0,
         46614.0,
@@ -796,7 +884,7 @@
       "history": [
         9430.0,
         9430.0,
-        9430.0,
+        8723.0,
         8723.0,
         8723.0,
         8723.0,
@@ -813,7 +901,7 @@
       "history": [
         11960.0,
         11960.0,
-        11960.0,
+        11063.0,
         11063.0,
         11063.0,
         11063.0,
@@ -830,7 +918,7 @@
       "history": [
         10580.0,
         10580.0,
-        10580.0,
+        9787.0,
         9787.0,
         9787.0,
         9787.0,
@@ -847,7 +935,7 @@
       "history": [
         9430.0,
         9430.0,
-        9430.0,
+        8723.0,
         8723.0,
         8723.0,
         8723.0,
@@ -863,7 +951,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-mh-158",
       "history": [
         11960.0,
-        11960.0,
+        11063.0,
         11063.0,
         11063.0,
         11063.0,
@@ -880,7 +968,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-mh-157",
       "history": [
         9430.0,
-        9430.0,
+        8723.0,
         8723.0,
         8723.0,
         8723.0,
@@ -931,7 +1019,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-handle-bags-mh-148",
       "history": [
         11960.0,
-        11960.0,
+        11063.0,
         11063.0,
         11063.0,
         11063.0,
@@ -948,7 +1036,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-mh-136",
       "history": [
         13800.0,
-        13800.0,
+        15525.0,
         15525.0,
         15525.0,
         15525.0,
@@ -965,7 +1053,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-mh-134",
       "history": [
         14289.0,
-        14289.0,
+        15525.0,
         15525.0,
         15525.0,
         15525.0,
@@ -982,8 +1070,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-133",
       "history": [
         14289.0,
-        14289.0,
         19550.0,
+        14289.0,
         14289.0,
         14289.0,
         14289.0,
@@ -999,8 +1087,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/dior-black-shoulder-bags-mh-132",
       "history": [
         25513.0,
-        25513.0,
         25875.0,
+        25513.0,
         25513.0,
         25513.0,
         25513.0,
@@ -1118,7 +1206,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-shoulder-bags-mh-226",
       "history": [
         20700.0,
-        20700.0,
+        22770.0,
         22770.0,
         22770.0,
         22770.0,
@@ -1135,7 +1223,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-mh-214",
       "history": [
         5750.0,
-        5750.0,
+        5319.0,
         5319.0,
         5319.0,
         5319.0,
@@ -1220,7 +1308,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-tote-bags-mh-397",
       "history": [
         20700.0,
-        20700.0,
+        27370.0,
         27370.0,
         27370.0,
         27370.0,
@@ -1237,7 +1325,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-green-tote-bags-mh-396",
       "history": [
         20125.0,
-        20125.0,
+        22770.0,
         22770.0,
         22770.0,
         22770.0,
@@ -1254,7 +1342,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/prada-green-handle-bags-mh-395",
       "history": [
         14088.0,
-        14088.0,
+        15008.0,
         15008.0,
         15008.0,
         15008.0,
@@ -1305,7 +1393,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-392",
       "history": [
         17710.0,
-        17710.0,
+        19665.0,
         19665.0,
         19665.0,
         19665.0,
@@ -1322,7 +1410,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-mh-390",
       "history": [
         13800.0,
-        13800.0,
+        13973.0,
         13973.0,
         13973.0,
         13973.0,
@@ -1339,7 +1427,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-black-tote-bags-mh-380",
       "history": [
         20125.0,
-        20125.0,
+        20700.0,
         20700.0,
         20700.0,
         20700.0,
@@ -1356,7 +1444,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-tote-bags-mh-379",
       "history": [
         20125.0,
-        20125.0,
+        20700.0,
         20700.0,
         20700.0,
         20700.0,
@@ -1475,7 +1563,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/prada-black-tote-bags-mh-363",
       "history": [
         22011.0,
-        22011.0,
+        25415.0,
         25415.0,
         25415.0,
         25415.0,
@@ -1492,7 +1580,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/prada-green-tote-bags-mh-358",
       "history": [
         13110.0,
-        13110.0,
+        14490.0,
         14490.0,
         14490.0,
         14490.0,
@@ -1509,7 +1597,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/prada-beige-handle-bags-mh-357",
       "history": [
         16704.0,
-        16704.0,
+        18630.0,
         18630.0,
         18630.0,
         18630.0,
@@ -1543,7 +1631,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-handle-bags-mh-351",
       "history": [
         17911.0,
-        17911.0,
+        19665.0,
         19665.0,
         19665.0,
         19665.0,
@@ -1560,7 +1648,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-344",
       "history": [
         16704.0,
-        16704.0,
+        20528.0,
         20528.0,
         20528.0,
         20528.0,
@@ -1577,7 +1665,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-342",
       "history": [
         18918.0,
-        18918.0,
+        20528.0,
         20528.0,
         20528.0,
         20528.0,
@@ -1594,7 +1682,7 @@
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-337",
       "history": [
         18113.0,
-        18113.0,
+        20528.0,
         20528.0,
         20528.0,
         20528.0,
@@ -1611,8 +1699,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-shoulder-bags-mh-333",
       "history": [
         21839.0,
-        21839.0,
         20201.0,
+        20747.0,
         20747.0,
         20747.0,
         20747.0,
@@ -1628,8 +1716,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/bally-brown-shoulder-bags-mh-332",
       "history": [
         24265.0,
-        24265.0,
         22446.0,
+        23052.0,
         23052.0,
         23052.0,
         23052.0,
@@ -1662,8 +1750,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-shoulder-bags-mh-330",
       "history": [
         24265.0,
-        24265.0,
         22446.0,
+        23052.0,
         23052.0,
         23052.0,
         23052.0,
@@ -1679,8 +1767,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/burberry-brown-pouches-mh-329",
       "history": [
         36398.0,
-        36398.0,
         33667.0,
+        34578.0,
         34578.0,
         34578.0,
         34578.0,
@@ -1696,8 +1784,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/etro-brown-handle-bags-mh-328",
       "history": [
         18199.0,
-        18199.0,
         16834.0,
+        17289.0,
         17289.0,
         17289.0,
         17289.0,
@@ -1713,8 +1801,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/etro-brown-pouches-mh-327",
       "history": [
         10919.0,
-        10919.0,
         10100.0,
+        10373.0,
         10373.0,
         10373.0,
         10373.0,
@@ -1730,8 +1818,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/burberry-beige-apparel-mh-326",
       "history": [
         12133.0,
-        12133.0,
         11223.0,
+        11526.0,
         11526.0,
         11526.0,
         11526.0,
@@ -1747,8 +1835,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/givenchy-white-scarves-mh-325",
       "history": [
         10919.0,
-        10919.0,
         10100.0,
+        10373.0,
         10373.0,
         10373.0,
         10373.0,
@@ -1764,8 +1852,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/foxey-yellow-apparel-mh-324",
       "history": [
         12133.0,
-        12133.0,
         11223.0,
+        11526.0,
         11526.0,
         11526.0,
         11526.0,
@@ -1799,7 +1887,7 @@
       "history": [
         54596.0,
         54596.0,
-        54596.0,
+        51866.0,
         51866.0,
         51866.0,
         51866.0,
@@ -1815,8 +1903,8 @@
       "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-multicolor-scarves-mh-320",
       "history": [
         8493.0,
-        8493.0,
         7856.0,
+        8068.0,
         8068.0,
         8068.0,
         8068.0,
