@@ -1,11 +1,148 @@
 {
   "initialized": true,
   "products": {
+    "15403659460978": {
+      "title": "Loewe Beige Scarves MH-479",
+      "price_jpy": 9706.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/loewe-beige-scarves-mh-479",
+      "history": [
+        9706.0
+      ]
+    },
+    "15403657494898": {
+      "title": "Burberry Red Scarves MH-478",
+      "price_jpy": 8493.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-red-scarves-mh-478",
+      "history": [
+        8493.0
+      ]
+    },
+    "15403655954802": {
+      "title": "Celine Bordeaux Scarves MH-477",
+      "price_jpy": 7280.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-bordeaux-scarves-mh-477",
+      "history": [
+        7280.0
+      ]
+    },
+    "15403644780914": {
+      "title": "Fendi Multicolor Scarves MH-476",
+      "price_jpy": 9706.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/fendi-multicolor-scarves-mh-476",
+      "history": [
+        9706.0
+      ]
+    },
+    "15403642061170": {
+      "title": "Versace Blue Scarves MH-475",
+      "price_jpy": 21839.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/versace-blue-scarves-mh-475",
+      "history": [
+        21839.0
+      ]
+    },
+    "15403618009458": {
+      "title": "Saint Laurent Pink Scarves MH-474",
+      "price_jpy": 8493.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-pink-scarves-mh-474",
+      "history": [
+        8493.0
+      ]
+    },
+    "15403604050290": {
+      "title": "Saint Laurent Multicolor Scarves MH-473",
+      "price_jpy": 7280.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-multicolor-scarves-mh-473",
+      "history": [
+        7280.0
+      ]
+    },
+    "15403603034482": {
+      "title": "Saint Laurent Multicolor Scarves MH-472",
+      "price_jpy": 9706.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-multicolor-scarves-mh-472",
+      "history": [
+        9706.0
+      ]
+    },
+    "15403586912626": {
+      "title": "Celine Gray Scarves MH-471",
+      "price_jpy": 9706.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-gray-scarves-mh-471",
+      "history": [
+        9706.0
+      ]
+    },
+    "15403584323954": {
+      "title": "Saint Laurent Navy Tote Bags MH-470",
+      "price_jpy": 36398.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-navy-tote-bags-mh-470",
+      "history": [
+        36398.0
+      ]
+    },
+    "15403574755698": {
+      "title": "Saint Laurent Black Tote Bags MH-469",
+      "price_jpy": 36398.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-black-tote-bags-mh-469",
+      "history": [
+        36398.0
+      ]
+    },
+    "15403572068722": {
+      "title": "Celine Bordeaux Shoulder Bags MH-468",
+      "price_jpy": 24265.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-bordeaux-shoulder-bags-mh-468",
+      "history": [
+        24265.0
+      ]
+    },
+    "15403556176242": {
+      "title": "Celine Navy Scarves MH-467",
+      "price_jpy": 7280.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-navy-scarves-mh-467",
+      "history": [
+        7280.0
+      ]
+    },
+    "15403548508530": {
+      "title": "Ferragamo Black Scarves MH-466",
+      "price_jpy": 9706.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-black-scarves-mh-466",
+      "history": [
+        9706.0
+      ]
+    },
+    "15403505418610": {
+      "title": "Hermes Blue Scarves MH-465",
+      "price_jpy": 47317.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/hermes-blue-scarves-mh-465",
+      "history": [
+        47317.0
+      ]
+    },
+    "15403497324914": {
+      "title": "Louis Vuitton Navy Scarves MH-464",
+      "price_jpy": 54596.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-navy-scarves-mh-464",
+      "history": [
+        54596.0
+      ]
+    },
+    "15403493884274": {
+      "title": "Hermes Blue Scarves MH-463",
+      "price_jpy": 54596.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/hermes-blue-scarves-mh-463",
+      "history": [
+        54596.0
+      ]
+    },
     "15403484217714": {
       "title": "Balenciaga Gray MH-260",
       "price_jpy": 30015.0,
       "url": "https://8ythrr-ay.myshopify.com/products/balenciaga-gray-mh-260",
       "history": [
+        30015.0,
         30015.0
       ]
     },
@@ -14,6 +151,7 @@
       "price_jpy": 20125.0,
       "url": "https://8ythrr-ay.myshopify.com/products/fendi-brown-shoulder-bags-mh-241",
       "history": [
+        20125.0,
         20125.0
       ]
     },
@@ -22,6 +160,7 @@
       "price_jpy": 19550.0,
       "url": "https://8ythrr-ay.myshopify.com/products/prada-green-tote-bags-mh-238",
       "history": [
+        19550.0,
         19550.0
       ]
     },
@@ -30,87 +169,98 @@
       "price_jpy": 20700.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-shoulder-bags-mh-237",
       "history": [
+        20700.0,
         20700.0
       ]
     },
     "15403469308274": {
       "title": "Bally Black Shoulder Bags MH-333",
-      "price_jpy": 20747.0,
+      "price_jpy": 21839.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-shoulder-bags-mh-333",
       "history": [
-        20747.0
+        20747.0,
+        21839.0
       ]
     },
     "15403462066546": {
       "title": "Bally Brown Shoulder Bags MH-332",
-      "price_jpy": 23052.0,
+      "price_jpy": 24265.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-brown-shoulder-bags-mh-332",
       "history": [
-        23052.0
+        23052.0,
+        24265.0
       ]
     },
     "15403453776242": {
       "title": "Bally Black Shoulder Bags MH-330",
-      "price_jpy": 23052.0,
+      "price_jpy": 24265.0,
       "url": "https://8ythrr-ay.myshopify.com/products/bally-black-shoulder-bags-mh-330",
       "history": [
-        23052.0
+        23052.0,
+        24265.0
       ]
     },
     "15403450138994": {
       "title": "Burberry Brown Pouches MH-329",
-      "price_jpy": 34578.0,
+      "price_jpy": 36398.0,
       "url": "https://8ythrr-ay.myshopify.com/products/burberry-brown-pouches-mh-329",
       "history": [
-        34578.0
+        34578.0,
+        36398.0
       ]
     },
     "15403449581938": {
       "title": "Etro Brown Handle Bags MH-328",
-      "price_jpy": 17289.0,
+      "price_jpy": 18199.0,
       "url": "https://8ythrr-ay.myshopify.com/products/etro-brown-handle-bags-mh-328",
       "history": [
-        17289.0
+        17289.0,
+        18199.0
       ]
     },
     "15403449123186": {
       "title": "Etro Brown Pouches MH-327",
-      "price_jpy": 10373.0,
+      "price_jpy": 10919.0,
       "url": "https://8ythrr-ay.myshopify.com/products/etro-brown-pouches-mh-327",
       "history": [
-        10373.0
+        10373.0,
+        10919.0
       ]
     },
     "15403448729970": {
       "title": "Givenchy White Scarves MH-325",
-      "price_jpy": 10373.0,
+      "price_jpy": 10919.0,
       "url": "https://8ythrr-ay.myshopify.com/products/givenchy-white-scarves-mh-325",
       "history": [
-        10373.0
+        10373.0,
+        10919.0
       ]
     },
     "15403443093874": {
       "title": "FOXEY Yellow Apparel MH-324",
-      "price_jpy": 11526.0,
+      "price_jpy": 12133.0,
       "url": "https://8ythrr-ay.myshopify.com/products/foxey-yellow-apparel-mh-324",
       "history": [
-        11526.0
+        11526.0,
+        12133.0
       ]
     },
     "15403442569586": {
       "title": "Hermes Multicolor Scarves MH-321",
-      "price_jpy": 51866.0,
+      "price_jpy": 54596.0,
       "url": "https://8ythrr-ay.myshopify.com/products/hermes-multicolor-scarves-mh-321",
       "history": [
-        51866.0
+        51866.0,
+        54596.0
       ]
     },
     "15403441652082": {
       "title": "Saint Laurent Multicolor Scarves MH-320",
-      "price_jpy": 8068.0,
+      "price_jpy": 8493.0,
       "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-multicolor-scarves-mh-320",
       "history": [
-        8068.0
+        8068.0,
+        8493.0
       ]
     },
     "15400971927922": {
@@ -6265,91 +6415,6 @@
         18630.0,
         18630.0,
         18630.0
-      ]
-    },
-    "15381937914226": {
-      "title": "Gucci Brown Handle Bags MH-353",
-      "price_jpy": 13800.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-handle-bags-mh-353",
-      "history": [
-        13800.0,
-        13800.0,
-        13800.0,
-        13800.0,
-        13800.0,
-        13800.0,
-        13800.0,
-        13800.0,
-        13800.0,
-        13800.0
-      ]
-    },
-    "15381931131250": {
-      "title": "Celine Brown Handle Bags MH-351",
-      "price_jpy": 19665.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-handle-bags-mh-351",
-      "history": [
-        19665.0,
-        19665.0,
-        19665.0,
-        19665.0,
-        19665.0,
-        19665.0,
-        19665.0,
-        19665.0,
-        19665.0,
-        19665.0
-      ]
-    },
-    "15381906948466": {
-      "title": "Celine Brown Tote Bags MH-344",
-      "price_jpy": 20528.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-344",
-      "history": [
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0
-      ]
-    },
-    "15381882536306": {
-      "title": "Celine Brown Tote Bags MH-342",
-      "price_jpy": 20528.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-342",
-      "history": [
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0
-      ]
-    },
-    "15381864382834": {
-      "title": "Celine Brown Tote Bags MH-337",
-      "price_jpy": 20528.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-337",
-      "history": [
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0,
-        20528.0
       ]
     },
     "15380702036338": {
