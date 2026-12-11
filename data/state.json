@@ -12,6 +12,7 @@
         13570.0,
         13570.0,
         13570.0,
+        13570.0,
         13570.0
       ]
     },
@@ -20,6 +21,7 @@
       "price_jpy": 11040.0,
       "url": "https://8ythrr-ay.myshopify.com/products/givenchy-brown-shoulder-bags-mh-496",
       "history": [
+        11040.0,
         11040.0,
         11040.0,
         11040.0,
@@ -40,6 +42,7 @@
         12420.0,
         12420.0,
         12420.0,
+        12420.0,
         12420.0
       ]
     },
@@ -48,6 +51,7 @@
       "price_jpy": 8510.0,
       "url": "https://8ythrr-ay.myshopify.com/products/givenchy-black-tote-bags-mh-494",
       "history": [
+        8510.0,
         8510.0,
         8510.0,
         8510.0,
@@ -68,6 +72,7 @@
         19119.0,
         19119.0,
         19119.0,
+        19119.0,
         19119.0
       ]
     },
@@ -76,6 +81,7 @@
       "price_jpy": 21678.0,
       "url": "https://8ythrr-ay.myshopify.com/products/chanel-black-tote-bags-mh-492",
       "history": [
+        21678.0,
         21678.0,
         21678.0,
         21678.0,
@@ -96,6 +102,7 @@
         17911.0,
         17911.0,
         17911.0,
+        17911.0,
         17911.0
       ]
     },
@@ -104,6 +111,7 @@
       "price_jpy": 8970.0,
       "url": "https://8ythrr-ay.myshopify.com/products/cartier-bordeaux-shoulder-bags-mh-490",
       "history": [
+        8970.0,
         8970.0,
         8970.0,
         8970.0,
@@ -124,6 +132,7 @@
         8970.0,
         8970.0,
         8970.0,
+        8970.0,
         8970.0
       ]
     },
@@ -132,6 +141,7 @@
       "price_jpy": 14893.0,
       "url": "https://8ythrr-ay.myshopify.com/products/prada-navy-backpacks-mh-488",
       "history": [
+        14893.0,
         14893.0,
         14893.0,
         14893.0,
@@ -152,6 +162,7 @@
         13800.0,
         13800.0,
         13800.0,
+        13800.0,
         13800.0
       ]
     },
@@ -160,6 +171,7 @@
       "price_jpy": 17911.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-gray-shoulder-bags-mh-486",
       "history": [
+        17911.0,
         17911.0,
         17911.0,
         17911.0,
@@ -182,22 +194,8 @@
         15496.0,
         15496.0,
         15496.0,
+        15496.0,
         15496.0
-      ]
-    },
-    "15408364355954": {
-      "title": "Louis Vuitton Brown Shoulder Bags MH-484",
-      "price_jpy": 20125.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-mh-484",
-      "history": [
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0
       ]
     },
     "15408358654322": {
@@ -205,6 +203,7 @@
       "price_jpy": 13800.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-navy-shoulder-bags-mh-483",
       "history": [
+        13800.0,
         13800.0,
         13800.0,
         13800.0,
@@ -220,6 +219,7 @@
       "price_jpy": 13800.0,
       "url": "https://8ythrr-ay.myshopify.com/products/prada-green-handle-bags-mh-482",
       "history": [
+        13800.0,
         13800.0,
         13800.0,
         13800.0,
@@ -500,23 +500,6 @@
         19665.0,
         19665.0,
         19665.0
-      ]
-    },
-    "15404074860914": {
-      "title": "Saint Laurent Black Shoulder Bags MH-481",
-      "price_jpy": 20125.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-black-shoulder-bags-mh-481",
-      "history": [
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0,
-        20125.0
       ]
     },
     "15404073681266": {
@@ -5041,23 +5024,6 @@
         15094.0
       ]
     },
-    "15400728527218": {
-      "title": "Hermes Black Handle Bags MH-442",
-      "price_jpy": 17106.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/hermes-black-handle-bags-mh-442",
-      "history": [
-        17106.0,
-        17106.0,
-        17106.0,
-        17106.0,
-        17106.0,
-        17106.0,
-        17106.0,
-        17106.0,
-        17106.0,
-        17106.0
-      ]
-    },
     "15400727249266": {
       "title": "Givenchy Bordeaux Shoulder Bags MH-441",
       "price_jpy": 8050.0,
@@ -5107,40 +5073,6 @@
         26680.0,
         26680.0,
         26680.0
-      ]
-    },
-    "15400624816498": {
-      "title": "Louis Vuitton Yellow Handle Bags MH-436",
-      "price_jpy": 21011.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-yellow-handle-bags-mh-436",
-      "history": [
-        21011.0,
-        21011.0,
-        21011.0,
-        21011.0,
-        21011.0,
-        21011.0,
-        21011.0,
-        21011.0,
-        21011.0,
-        21011.0
-      ]
-    },
-    "15400622096754": {
-      "title": "Louis Vuitton Brown Shoulder Bags MH-435",
-      "price_jpy": 28848.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-shoulder-bags-mh-435",
-      "history": [
-        28848.0,
-        28848.0,
-        28848.0,
-        28848.0,
-        28848.0,
-        28848.0,
-        28848.0,
-        28848.0,
-        28848.0,
-        28848.0
       ]
     },
     "15400620065138": {
@@ -42188,7 +42120,7 @@
     },
     "15195349025138": {
       "title": "Hermes Green A-17289",
-      "price_jpy": 36805.0,
+      "price_jpy": 33220.0,
       "url": "https://8ythrr-ay.myshopify.com/products/hermes-green-a-17289",
       "history": [
         36805.0,
@@ -42200,7 +42132,7 @@
         36805.0,
         36805.0,
         36805.0,
-        36805.0
+        33220.0
       ]
     },
     "15195348992370": {
@@ -63302,7 +63234,7 @@
     },
     "15129310462322": {
       "title": "Hermes Orange Pouches A-17252",
-      "price_jpy": 14960.0,
+      "price_jpy": 13561.0,
       "url": "https://8ythrr-ay.myshopify.com/products/hermes-orange-pouches-a-17252",
       "history": [
         14960.0,
@@ -63314,7 +63246,7 @@
         14960.0,
         14960.0,
         14960.0,
-        14960.0
+        13561.0
       ]
     },
     "15129310429554": {
@@ -63540,7 +63472,7 @@
     },
     "15129309184370": {
       "title": "Gucci Silver Necklaces A-17281",
-      "price_jpy": 20485.0,
+      "price_jpy": 18475.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-silver-necklaces-a-17281",
       "history": [
         20485.0,
@@ -63552,7 +63484,7 @@
         20485.0,
         20485.0,
         20485.0,
-        20485.0
+        18475.0
       ]
     },
     "15129309151602": {
@@ -63608,7 +63540,7 @@
     },
     "15129309053298": {
       "title": "Gucci Black Wallets A-17272",
-      "price_jpy": 28645.0,
+      "price_jpy": 25847.0,
       "url": "https://8ythrr-ay.myshopify.com/products/gucci-black-wallets-a-17272",
       "history": [
         28645.0,
@@ -63620,7 +63552,7 @@
         28645.0,
         28645.0,
         28645.0,
-        28645.0
+        25847.0
       ]
     },
     "15129309020530": {
@@ -64356,7 +64288,7 @@
     },
     "15129313509746": {
       "title": "Louis Vuitton Multicolor Pouches A-17225",
-      "price_jpy": 128180.0,
+      "price_jpy": 115545.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-multicolor-pouches-a-17225",
       "history": [
         128180.0,
@@ -64368,12 +64300,12 @@
         128180.0,
         128180.0,
         128180.0,
-        128180.0
+        115545.0
       ]
     },
     "15129313476978": {
       "title": "Louis Vuitton Multicolor Handle Bags A-17220",
-      "price_jpy": 77775.0,
+      "price_jpy": 70082.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-multicolor-handle-bags-a-17220",
       "history": [
         77775.0,
@@ -64385,7 +64317,7 @@
         77775.0,
         77775.0,
         77775.0,
-        77775.0
+        70082.0
       ]
     },
     "15129313411442": {
@@ -64407,7 +64339,7 @@
     },
     "15129313378674": {
       "title": "Prada Black Shoulder Bags A-17227",
-      "price_jpy": 47005.0,
+      "price_jpy": 42436.0,
       "url": "https://8ythrr-ay.myshopify.com/products/prada-black-shoulder-bags-a-17227",
       "history": [
         47005.0,
@@ -64419,7 +64351,7 @@
         47005.0,
         47005.0,
         47005.0,
-        47005.0
+        42436.0
       ]
     },
     "15129312592242": {
@@ -64509,7 +64441,7 @@
     },
     "15129312395634": {
       "title": "Balenciaga Gray Pouches A-17249",
-      "price_jpy": 13600.0,
+      "price_jpy": 12332.0,
       "url": "https://8ythrr-ay.myshopify.com/products/balenciaga-gray-pouches-a-17249",
       "history": [
         13600.0,
@@ -64521,7 +64453,7 @@
         13600.0,
         13600.0,
         13600.0,
-        13600.0
+        12332.0
       ]
     },
     "15129312330098": {
@@ -64577,7 +64509,7 @@
     },
     "15129312199026": {
       "title": "Louis Vuitton Brown Handle Bags A-17231",
-      "price_jpy": 92055.0,
+      "price_jpy": 82983.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-handle-bags-a-17231",
       "history": [
         92055.0,
@@ -64589,12 +64521,12 @@
         92055.0,
         92055.0,
         92055.0,
-        92055.0
+        82983.0
       ]
     },
     "15129312166258": {
       "title": "Celine Gray Tote Bags A-17236",
-      "price_jpy": 30005.0,
+      "price_jpy": 27077.0,
       "url": "https://8ythrr-ay.myshopify.com/products/celine-gray-tote-bags-a-17236",
       "history": [
         30005.0,
@@ -64606,7 +64538,7 @@
         30005.0,
         30005.0,
         30005.0,
-        30005.0
+        27077.0
       ]
     },
     "15129312133490": {
@@ -64730,7 +64662,7 @@
     },
     "15129311904114": {
       "title": "Ferragamo Purple Handle Bags A-17230",
-      "price_jpy": 37485.0,
+      "price_jpy": 33836.0,
       "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-purple-handle-bags-a-17230",
       "history": [
         37485.0,
@@ -64742,7 +64674,7 @@
         37485.0,
         37485.0,
         37485.0,
-        37485.0
+        33836.0
       ]
     },
     "15129311871346": {
@@ -64781,7 +64713,7 @@
     },
     "15129310986610": {
       "title": "Louis Vuitton Brown Pouches A-17263",
-      "price_jpy": 29325.0,
+      "price_jpy": 26463.0,
       "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-pouches-a-17263",
       "history": [
         29325.0,
@@ -64793,7 +64725,7 @@
         29325.0,
         29325.0,
         29325.0,
-        29325.0
+        26463.0
       ]
     },
     "15129310953842": {
@@ -64815,7 +64747,7 @@
     },
     "15129310921074": {
       "title": "Saint Laurent Black Small goods A-17254",
-      "price_jpy": 28645.0,
+      "price_jpy": 25848.0,
       "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-black-small-goods-a-17254",
       "history": [
         28645.0,
@@ -64827,7 +64759,7 @@
         28645.0,
         28645.0,
         28645.0,
-        28645.0
+        25848.0
       ]
     },
     "15129310888306": {
