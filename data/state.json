@@ -1,11 +1,260 @@
 {
   "initialized": true,
   "products": {
+    "15453768843634": {
+      "title": "Balenciaga White Shoulder Bags MH-746",
+      "price_jpy": 28681.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/balenciaga-white-shoulder-bags-mh-746",
+      "history": [
+        28681.0
+      ]
+    },
+    "15453768089970": {
+      "title": "CITIZEN Silver Watches MH-745",
+      "price_jpy": 22011.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/citizen-silver-watches-mh-745",
+      "history": [
+        22011.0
+      ]
+    },
+    "15453767238002": {
+      "title": "Gucci White Handle Bags MH-366",
+      "price_jpy": 42504.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-white-handle-bags-mh-366",
+      "history": [
+        42504.0
+      ]
+    },
+    "15453766812018": {
+      "title": "Hermes Black Handle Bags MH-442",
+      "price_jpy": 17106.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/hermes-black-handle-bags-mh-442",
+      "history": [
+        17106.0
+      ]
+    },
+    "15453766484338": {
+      "title": "Bottega Veneta Black MH-454",
+      "price_jpy": 5463.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/bottega-veneta-black-mh-454",
+      "history": [
+        5463.0
+      ]
+    },
+    "15453766123890": {
+      "title": "Cartier Bordeaux MH-387",
+      "price_jpy": 8970.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/cartier-bordeaux-mh-387",
+      "history": [
+        8970.0
+      ]
+    },
+    "15453765763442": {
+      "title": "Burberry Black MH-362",
+      "price_jpy": 16905.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/burberry-black-mh-362",
+      "history": [
+        16905.0
+      ]
+    },
+    "15453765468530": {
+      "title": "Dior Green Handle Bags MH-355",
+      "price_jpy": 74060.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-green-handle-bags-mh-355",
+      "history": [
+        74060.0
+      ]
+    },
+    "15453764878706": {
+      "title": "Louis Vuitton Brown MH-742",
+      "price_jpy": 20125.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-mh-742",
+      "history": [
+        20125.0
+      ]
+    },
+    "15453764714866": {
+      "title": "Louis Vuitton Brown MH-741",
+      "price_jpy": 20125.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-brown-mh-741",
+      "history": [
+        20125.0
+      ]
+    },
+    "15453764059506": {
+      "title": "Givenchy Navy Shoulder Bags MH-736",
+      "price_jpy": 10580.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/givenchy-navy-shoulder-bags-mh-736",
+      "history": [
+        10580.0
+      ]
+    },
+    "15453762421106": {
+      "title": "Prada Black Handle Bags MH-728",
+      "price_jpy": 20844.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/prada-black-handle-bags-mh-728",
+      "history": [
+        20844.0
+      ]
+    },
+    "15453760717170": {
+      "title": "Celine Brown Handle Bags MH-722",
+      "price_jpy": 17710.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-handle-bags-mh-722",
+      "history": [
+        17710.0
+      ]
+    },
+    "15453756621170": {
+      "title": "Gucci Brown Shoulder Bags MH-375",
+      "price_jpy": 34132.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-shoulder-bags-mh-375",
+      "history": [
+        34132.0
+      ]
+    },
+    "15453756064114": {
+      "title": "Ferragamo Red Shoulder Bags MH-712",
+      "price_jpy": 36398.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/ferragamo-red-shoulder-bags-mh-712",
+      "history": [
+        36398.0
+      ]
+    },
+    "15453755572594": {
+      "title": "Chloe Blue Shoulder Bags MH-710",
+      "price_jpy": 50957.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/chloe-blue-shoulder-bags-mh-710",
+      "history": [
+        50957.0
+      ]
+    },
+    "15453755015538": {
+      "title": "Dior Black Travel Bags MH-709",
+      "price_jpy": 44114.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/dior-black-travel-bags-mh-709",
+      "history": [
+        44114.0
+      ]
+    },
+    "15453754458482": {
+      "title": "Louis Vuitton Gold Tote Bags MH-694",
+      "price_jpy": 21678.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-gold-tote-bags-mh-694",
+      "history": [
+        21678.0
+      ]
+    },
+    "15453753344370": {
+      "title": "Celine Brown Tote Bags MH-697",
+      "price_jpy": 5290.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-tote-bags-mh-697",
+      "history": [
+        5290.0
+      ]
+    },
+    "15453752000882": {
+      "title": "Saint Laurent Black Shoulder Bags MH-699",
+      "price_jpy": 15496.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-black-shoulder-bags-mh-699",
+      "history": [
+        15496.0
+      ]
+    },
+    "15453748789618": {
+      "title": "Celine Black Backpacks MH-704",
+      "price_jpy": 20125.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-black-backpacks-mh-704",
+      "history": [
+        20125.0
+      ]
+    },
+    "15453748199794": {
+      "title": "Celine Beige Shoulder Bags MH-701",
+      "price_jpy": 20125.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-beige-shoulder-bags-mh-701",
+      "history": [
+        20125.0
+      ]
+    },
+    "15453746299250": {
+      "title": "Louis Vuitton Green MH-691",
+      "price_jpy": 17308.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-green-mh-691",
+      "history": [
+        17308.0
+      ]
+    },
+    "15453745906034": {
+      "title": "Valentino Brown MH-689",
+      "price_jpy": 5980.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/valentino-brown-mh-689",
+      "history": [
+        5980.0
+      ]
+    },
+    "15453744955762": {
+      "title": "Louis Vuitton Red Wallets MH-688",
+      "price_jpy": 12420.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/louis-vuitton-red-wallets-mh-688",
+      "history": [
+        12420.0
+      ]
+    },
+    "15453744300402": {
+      "title": "Hermes Blue Pouches MH-686",
+      "price_jpy": 15496.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/hermes-blue-pouches-mh-686",
+      "history": [
+        15496.0
+      ]
+    },
+    "15453744005490": {
+      "title": "MARIO VALENTINO Black MH-685",
+      "price_jpy": 5980.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/mario-valentino-black-mh-685",
+      "history": [
+        5980.0
+      ]
+    },
+    "15453743612274": {
+      "title": "Saint Laurent Black MH-684",
+      "price_jpy": 13800.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/saint-laurent-black-mh-684",
+      "history": [
+        13800.0
+      ]
+    },
+    "15453743317362": {
+      "title": "Celine Brown Shoulder Bags MH-226",
+      "price_jpy": 20493.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/celine-brown-shoulder-bags-mh-226",
+      "history": [
+        20493.0
+      ]
+    },
+    "15453737681266": {
+      "title": "Gucci White Tote Bags MH-78",
+      "price_jpy": 30515.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-white-tote-bags-mh-78",
+      "history": [
+        30515.0
+      ]
+    },
+    "15453734273394": {
+      "title": "Gucci Beige Tote Bags MH-354",
+      "price_jpy": 20677.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-beige-tote-bags-mh-354",
+      "history": [
+        20677.0
+      ]
+    },
     "15453144777074": {
       "title": "Longchamp Black Shoulder Bags MH-621",
       "price_jpy": 24012.0,
       "url": "https://8ythrr-ay.myshopify.com/products/longchamp-black-shoulder-bags-mh-621",
       "history": [
+        24012.0,
         24012.0
       ]
     },
@@ -7353,23 +7602,6 @@
         35184.0
       ]
     },
-    "15441814520178": {
-      "title": "Prada Brown Shoulder Bags MH-656",
-      "price_jpy": 33971.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/prada-brown-shoulder-bags-mh-656",
-      "history": [
-        33971.0,
-        33971.0,
-        33971.0,
-        33971.0,
-        33971.0,
-        33971.0,
-        33971.0,
-        33971.0,
-        33971.0,
-        33971.0
-      ]
-    },
     "15441813209458": {
       "title": "Louis Vuitton Brown Pouches MH-618",
       "price_jpy": 24012.0,
@@ -7385,23 +7617,6 @@
         24012.0,
         24012.0,
         24012.0
-      ]
-    },
-    "15441807475058": {
-      "title": "Gucci Green Handle Bags MH-253",
-      "price_jpy": 18616.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/gucci-green-handle-bags-mh-253",
-      "history": [
-        18616.0,
-        18616.0,
-        18616.0,
-        18616.0,
-        18616.0,
-        18616.0,
-        18616.0,
-        18616.0,
-        18616.0,
-        18616.0
       ]
     },
     "15441802199410": {
@@ -63210,7 +63425,7 @@
         20485.0,
         20485.0,
         20485.0,
-        20485.0,
+        18450.0,
         18450.0,
         18450.0
       ]
@@ -63227,7 +63442,7 @@
         31365.0,
         31365.0,
         31365.0,
-        31365.0,
+        28280.0,
         28280.0,
         28280.0
       ]
@@ -63346,7 +63561,7 @@
         28645.0,
         28645.0,
         28645.0,
-        28645.0,
+        25823.0,
         25823.0,
         25823.0
       ]
@@ -63550,7 +63765,7 @@
         30005.0,
         30005.0,
         30005.0,
-        30005.0,
+        27052.0,
         27052.0,
         27052.0
       ]
@@ -63754,7 +63969,7 @@
         24565.0,
         24565.0,
         24565.0,
-        24565.0,
+        22137.0,
         22137.0,
         22137.0
       ]
@@ -63771,7 +63986,7 @@
         28645.0,
         28645.0,
         28645.0,
-        28645.0,
+        25823.0,
         25823.0,
         25823.0
       ]
@@ -63805,7 +64020,7 @@
         35445.0,
         35445.0,
         35445.0,
-        35445.0,
+        31966.0,
         31966.0,
         31966.0
       ]
@@ -64128,7 +64343,7 @@
         30005.0,
         30005.0,
         30005.0,
-        30005.0,
+        27052.0,
         27052.0,
         27052.0
       ]
@@ -64247,7 +64462,7 @@
         120700.0,
         120700.0,
         120700.0,
-        120700.0,
+        108762.0,
         108762.0,
         108762.0
       ]
@@ -64298,7 +64513,7 @@
         66130.0,
         66130.0,
         66130.0,
-        66130.0,
+        59613.0,
         59613.0,
         59613.0
       ]
@@ -64434,7 +64649,7 @@
         86105.0,
         86105.0,
         86105.0,
-        86105.0,
+        82958.0,
         82958.0,
         82958.0
       ]
@@ -64451,7 +64666,7 @@
         68170.0,
         68170.0,
         68170.0,
-        68170.0,
+        61456.0,
         61456.0,
         61456.0
       ]
@@ -64468,7 +64683,7 @@
         43690.0,
         43690.0,
         43690.0,
-        43690.0,
+        39339.0,
         39339.0,
         39339.0
       ]
@@ -64587,7 +64802,7 @@
         46410.0,
         46410.0,
         46410.0,
-        46410.0,
+        41796.0,
         41796.0,
         41796.0
       ]
@@ -64723,7 +64938,7 @@
         34085.0,
         34085.0,
         34085.0,
-        34085.0,
+        30738.0,
         30738.0,
         30738.0
       ]
@@ -64808,7 +65023,7 @@
         28645.0,
         28645.0,
         28645.0,
-        28645.0,
+        25823.0,
         25823.0,
         25823.0
       ]
@@ -65012,7 +65227,7 @@
         51850.0,
         51850.0,
         51850.0,
-        51850.0,
+        46711.0,
         46711.0,
         46711.0
       ]
@@ -65301,7 +65516,7 @@
         34085.0,
         34085.0,
         34085.0,
-        34085.0,
+        30739.0,
         30739.0,
         30739.0
       ]
@@ -65488,7 +65703,7 @@
         36805.0,
         36805.0,
         36805.0,
-        36805.0,
+        33196.0,
         33196.0,
         33196.0
       ]
@@ -65760,7 +65975,7 @@
         93415.0,
         93415.0,
         93415.0,
-        93415.0,
+        84187.0,
         84187.0,
         84187.0
       ]
