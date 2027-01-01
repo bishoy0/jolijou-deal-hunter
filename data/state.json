@@ -1,6 +1,14 @@
 {
   "initialized": true,
   "products": {
+    "15474136809842": {
+      "title": "Gucci Brown Shoulder Bags MH-563",
+      "price_jpy": 38640.0,
+      "url": "https://8ythrr-ay.myshopify.com/products/gucci-brown-shoulder-bags-mh-563",
+      "history": [
+        38640.0
+      ]
+    },
     "15465815966066": {
       "title": "Gucci Gold Earrings A-23260",
       "price_jpy": 24100.0,
@@ -1633,23 +1641,6 @@
         2689.0
       ]
     },
-    "15465592652146": {
-      "title": "SEIKO Gold Watches MH-315",
-      "price_jpy": 7681.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/seiko-gold-watches-mh-315",
-      "history": [
-        7681.0,
-        7681.0,
-        7681.0,
-        7681.0,
-        7681.0,
-        7681.0,
-        7681.0,
-        7681.0,
-        7681.0,
-        7681.0
-      ]
-    },
     "15465592095090": {
       "title": "Fendi Blue Shoulder Bags MH-404",
       "price_jpy": 85407.0,
@@ -1820,23 +1811,6 @@
         31683.0
       ]
     },
-    "15465582690674": {
-      "title": "Prada Black Backpacks MH-609",
-      "price_jpy": 31136.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/prada-black-backpacks-mh-609",
-      "history": [
-        31136.0,
-        31136.0,
-        31136.0,
-        31136.0,
-        31136.0,
-        31136.0,
-        31136.0,
-        31136.0,
-        31136.0,
-        31136.0
-      ]
-    },
     "15465580462450": {
       "title": "Dior Brown Shoulder Bags MH-614",
       "price_jpy": 21850.0,
@@ -1852,23 +1826,6 @@
         21850.0,
         21850.0,
         21850.0
-      ]
-    },
-    "15465579250034": {
-      "title": "Gucci Black Shoulder Bags MH-627",
-      "price_jpy": 19961.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/gucci-black-shoulder-bags-mh-627",
-      "history": [
-        19961.0,
-        19961.0,
-        19961.0,
-        19961.0,
-        19961.0,
-        19961.0,
-        19961.0,
-        19961.0,
-        19961.0,
-        19961.0
       ]
     },
     "15465577382258": {
@@ -2925,23 +2882,6 @@
         14203.0
       ]
     },
-    "15465505685874": {
-      "title": "Balenciaga Black Hats MH-29",
-      "price_jpy": 18573.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/balenciaga-black-hats-mh-29",
-      "history": [
-        18573.0,
-        18573.0,
-        18573.0,
-        18573.0,
-        18573.0,
-        18573.0,
-        18573.0,
-        18573.0,
-        18573.0,
-        18573.0
-      ]
-    },
     "15465504768370": {
       "title": "Gucci Orange Tote Bags MH-52",
       "price_jpy": 20648.0,
@@ -3161,23 +3101,6 @@
         50276.0,
         50276.0,
         50276.0
-      ]
-    },
-    "15465486549362": {
-      "title": "Dunhill Black Wallets MH-604",
-      "price_jpy": 4589.0,
-      "url": "https://8ythrr-ay.myshopify.com/products/dunhill-black-wallets-mh-604",
-      "history": [
-        4589.0,
-        4589.0,
-        4589.0,
-        4589.0,
-        4589.0,
-        4589.0,
-        4589.0,
-        4589.0,
-        4589.0,
-        4589.0
       ]
     },
     "15465357640050": {
@@ -60516,7 +60439,7 @@
         79220.0,
         79220.0,
         79220.0,
-        79220.0,
+        71393.0,
         71393.0,
         71393.0
       ]
